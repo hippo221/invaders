@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "en_001",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘borrow’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "빌리다",
+      "도착하다",
+      "초대하다",
+      "나르다"
+    ],
+    "why": "borrow는 ‘빌리다’라는 뜻입니다.",
+    "family": "en_001"
+  },
+  {
+    "id": "en_002",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "May I ___ your pencil?\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "borrow",
+      "lend",
+      "break",
+      "draw"
+    ],
+    "why": "borrow는 ‘빌리다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_002"
+  },
+  {
+    "id": "en_003",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘arrive’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "도착하다",
+      "선택하다",
+      "끝내다",
+      "배우다"
+    ],
+    "why": "arrive는 ‘도착하다’라는 뜻입니다.",
+    "family": "en_003"
+  },
+  {
+    "id": "en_004",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "We will ___ at the station at noon.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "arrive",
+      "leave",
+      "forget",
+      "carry"
+    ],
+    "why": "arrive는 ‘도착하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_004"
+  },
+  {
+    "id": "en_005",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘choose’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "선택하다",
+      "초대하다",
+      "기억하다",
+      "기다리다"
+    ],
+    "why": "choose는 ‘선택하다’라는 뜻입니다.",
+    "family": "en_005"
+  },
+  {
+    "id": "en_006",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Please ___ one of these books.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "choose",
+      "close",
+      "lose",
+      "clean"
+    ],
+    "why": "choose는 ‘선택하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_006"
+  },
+  {
+    "id": "en_007",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘invite’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "초대하다",
+      "끝내다",
+      "나르다",
+      "돌려주다"
+    ],
+    "why": "invite는 ‘초대하다’라는 뜻입니다.",
+    "family": "en_007"
+  },
+  {
+    "id": "en_008",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "I will ___ Mina to my birthday party.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "invite",
+      "follow",
+      "visit",
+      "thank"
+    ],
+    "why": "invite는 ‘초대하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_008"
+  },
+  {
+    "id": "en_009",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘finish’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "끝내다",
+      "기억하다",
+      "배우다",
+      "빌리다"
+    ],
+    "why": "finish는 ‘끝내다’라는 뜻입니다.",
+    "family": "en_009"
+  },
+  {
+    "id": "en_010",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "I must ___ my homework before dinner.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "finish",
+      "start",
+      "share",
+      "watch"
+    ],
+    "why": "finish는 ‘끝내다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_010"
+  },
+  {
+    "id": "en_011",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘remember’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "기억하다",
+      "나르다",
+      "기다리다",
+      "도착하다"
+    ],
+    "why": "remember는 ‘기억하다’라는 뜻입니다.",
+    "family": "en_011"
+  },
+  {
+    "id": "en_012",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Please ___ my phone number.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "remember",
+      "forget",
+      "change",
+      "hide"
+    ],
+    "why": "remember는 ‘기억하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_012"
+  },
+  {
+    "id": "en_013",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘carry’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "나르다",
+      "배우다",
+      "돌려주다",
+      "선택하다"
+    ],
+    "why": "carry는 ‘나르다’라는 뜻입니다.",
+    "family": "en_013"
+  },
+  {
+    "id": "en_014",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Can you ___ this heavy box upstairs?\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "carry",
+      "open",
+      "draw",
+      "read"
+    ],
+    "why": "carry는 ‘나르다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_014"
+  },
+  {
+    "id": "en_015",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘learn’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "배우다",
+      "기다리다",
+      "빌리다",
+      "초대하다"
+    ],
+    "why": "learn는 ‘배우다’라는 뜻입니다.",
+    "family": "en_015"
+  },
+  {
+    "id": "en_016",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "I want to ___ how to swim.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "learn",
+      "teach",
+      "forget",
+      "send"
+    ],
+    "why": "learn는 ‘배우다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_016"
+  },
+  {
+    "id": "en_017",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘wait’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "기다리다",
+      "돌려주다",
+      "도착하다",
+      "끝내다"
+    ],
+    "why": "wait는 ‘기다리다’라는 뜻입니다.",
+    "family": "en_017"
+  },
+  {
+    "id": "en_018",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Please ___ here until the bus comes.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "wait",
+      "run",
+      "leave",
+      "turn"
+    ],
+    "why": "wait는 ‘기다리다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_018"
+  },
+  {
+    "id": "en_019",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘return’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "돌려주다",
+      "빌리다",
+      "선택하다",
+      "기억하다"
+    ],
+    "why": "return는 ‘돌려주다’라는 뜻입니다.",
+    "family": "en_019"
+  },
+  {
+    "id": "en_020",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Please ___ the book to the library.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "return",
+      "buy",
+      "keep",
+      "show"
+    ],
+    "why": "return는 ‘돌려주다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_020"
+  },
+  {
+    "id": "en_021",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘quiet’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "조용한",
+      "배고픈",
+      "조심하는",
+      "값싼"
+    ],
+    "why": "quiet는 ‘조용한’라는 뜻입니다.",
+    "family": "en_021"
+  },
+  {
+    "id": "en_022",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "The library is very ___; nobody is talking.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "quiet",
+      "noisy",
+      "bright",
+      "wet"
+    ],
+    "why": "quiet는 ‘조용한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_022"
+  },
+  {
+    "id": "en_023",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘hungry’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "배고픈",
+      "일찍",
+      "건강한",
+      "목마른"
+    ],
+    "why": "hungry는 ‘배고픈’라는 뜻입니다.",
+    "family": "en_023"
+  },
+  {
+    "id": "en_024",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "I haven't eaten all day, so I am ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "hungry",
+      "sleepy",
+      "angry",
+      "thirsty"
+    ],
+    "why": "hungry는 ‘배고픈’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_024"
+  },
+  {
+    "id": "en_025",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘early’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "일찍",
+      "조심하는",
+      "비어 있는",
+      "바쁜"
+    ],
+    "why": "early는 ‘일찍’라는 뜻입니다.",
+    "family": "en_025"
+  },
+  {
+    "id": "en_026",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "We got to school ___, before anyone else.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "early",
+      "late",
+      "slowly",
+      "again"
+    ],
+    "why": "early는 ‘일찍’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_026"
+  },
+  {
+    "id": "en_027",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘careful’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "조심하는",
+      "건강한",
+      "값싼",
+      "친절한"
+    ],
+    "why": "careful는 ‘조심하는’라는 뜻입니다.",
+    "family": "en_027"
+  },
+  {
+    "id": "en_028",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Be ___ when crossing the busy road.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "careful",
+      "careless",
+      "lazy",
+      "lonely"
+    ],
+    "why": "careful는 ‘조심하는’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_028"
+  },
+  {
+    "id": "en_029",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘healthy’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "건강한",
+      "비어 있는",
+      "목마른",
+      "조용한"
+    ],
+    "why": "healthy는 ‘건강한’라는 뜻입니다.",
+    "family": "en_029"
+  },
+  {
+    "id": "en_030",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Vegetables are part of a ___ diet.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "healthy",
+      "noisy",
+      "heavy",
+      "dirty"
+    ],
+    "why": "healthy는 ‘건강한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_030"
+  },
+  {
+    "id": "en_031",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘empty’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "비어 있는",
+      "값싼",
+      "바쁜",
+      "배고픈"
+    ],
+    "why": "empty는 ‘비어 있는’라는 뜻입니다.",
+    "family": "en_031"
+  },
+  {
+    "id": "en_032",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "There is nothing in this box. It is ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "empty",
+      "full",
+      "round",
+      "wet"
+    ],
+    "why": "empty는 ‘비어 있는’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_032"
+  },
+  {
+    "id": "en_033",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘cheap’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "값싼",
+      "목마른",
+      "친절한",
+      "일찍"
+    ],
+    "why": "cheap는 ‘값싼’라는 뜻입니다.",
+    "family": "en_033"
+  },
+  {
+    "id": "en_034",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "This pen costs only 100 won. It is ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "cheap",
+      "expensive",
+      "heavy",
+      "long"
+    ],
+    "why": "cheap는 ‘값싼’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_034"
+  },
+  {
+    "id": "en_035",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘thirsty’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "목마른",
+      "바쁜",
+      "조용한",
+      "조심하는"
+    ],
+    "why": "thirsty는 ‘목마른’라는 뜻입니다.",
+    "family": "en_035"
+  },
+  {
+    "id": "en_036",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "After running, I was ___ and wanted water.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "thirsty",
+      "hungry",
+      "afraid",
+      "bored"
+    ],
+    "why": "thirsty는 ‘목마른’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_036"
+  },
+  {
+    "id": "en_037",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘busy’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "바쁜",
+      "친절한",
+      "배고픈",
+      "건강한"
+    ],
+    "why": "busy는 ‘바쁜’라는 뜻입니다.",
+    "family": "en_037"
+  },
+  {
+    "id": "en_038",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "I have five meetings today. I am very ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "busy",
+      "free",
+      "quiet",
+      "weak"
+    ],
+    "why": "busy는 ‘바쁜’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_038"
+  },
+  {
+    "id": "en_039",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘kind’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "친절한",
+      "조용한",
+      "일찍",
+      "비어 있는"
+    ],
+    "why": "kind는 ‘친절한’라는 뜻입니다.",
+    "family": "en_039"
+  },
+  {
+    "id": "en_040",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "She helps everyone. She is very ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "kind",
+      "rude",
+      "strict",
+      "lazy"
+    ],
+    "why": "kind는 ‘친절한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_040"
+  },
+  {
+    "id": "en_041",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘weather’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "날씨",
+      "도서관",
+      "과목",
+      "조언"
+    ],
+    "why": "weather는 ‘날씨’라는 뜻입니다.",
+    "family": "en_041"
+  },
+  {
+    "id": "en_042",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "The ___ is sunny today.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "weather",
+      "season",
+      "holiday",
+      "month"
+    ],
+    "why": "weather는 ‘날씨’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_042"
+  },
+  {
+    "id": "en_043",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘library’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "도서관",
+      "이웃",
+      "여행",
+      "습관"
+    ],
+    "why": "library는 ‘도서관’라는 뜻입니다.",
+    "family": "en_043"
+  },
+  {
+    "id": "en_044",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "We borrow books from the ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "library",
+      "hospital",
+      "airport",
+      "station"
+    ],
+    "why": "library는 ‘도서관’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_044"
+  },
+  {
+    "id": "en_045",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘neighbor’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "이웃",
+      "과목",
+      "표",
+      "이유"
+    ],
+    "why": "neighbor는 ‘이웃’라는 뜻입니다.",
+    "family": "en_045"
+  },
+  {
+    "id": "en_046",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Our ___ lives next door.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "neighbor",
+      "teacher",
+      "driver",
+      "visitor"
+    ],
+    "why": "neighbor는 ‘이웃’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_046"
+  },
+  {
+    "id": "en_047",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘subject’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "과목",
+      "여행",
+      "조언",
+      "미래"
+    ],
+    "why": "subject는 ‘과목’라는 뜻입니다.",
+    "family": "en_047"
+  },
+  {
+    "id": "en_048",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Math is my favorite school ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "subject",
+      "meal",
+      "game",
+      "color"
+    ],
+    "why": "subject는 ‘과목’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_048"
+  },
+  {
+    "id": "en_049",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘journey’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "여행",
+      "표",
+      "습관",
+      "날씨"
+    ],
+    "why": "journey는 ‘여행’라는 뜻입니다.",
+    "family": "en_049"
+  },
+  {
+    "id": "en_050",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "The long ___ by train took six hours.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "journey",
+      "lesson",
+      "meeting",
+      "meal"
+    ],
+    "why": "journey는 ‘여행’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_050"
+  },
+  {
+    "id": "en_051",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘ticket’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "표",
+      "조언",
+      "이유",
+      "도서관"
+    ],
+    "why": "ticket는 ‘표’라는 뜻입니다.",
+    "family": "en_051"
+  },
+  {
+    "id": "en_052",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "You need a ___ to enter the concert.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "ticket",
+      "wallet",
+      "letter",
+      "clock"
+    ],
+    "why": "ticket는 ‘표’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_052"
+  },
+  {
+    "id": "en_053",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘advice’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "조언",
+      "습관",
+      "미래",
+      "이웃"
+    ],
+    "why": "advice는 ‘조언’라는 뜻입니다.",
+    "family": "en_053"
+  },
+  {
+    "id": "en_054",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "My teacher gave me useful ___ about studying.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "advice",
+      "weather",
+      "noise",
+      "traffic"
+    ],
+    "why": "advice는 ‘조언’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_054"
+  },
+  {
+    "id": "en_055",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘habit’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "습관",
+      "이유",
+      "날씨",
+      "과목"
+    ],
+    "why": "habit는 ‘습관’라는 뜻입니다.",
+    "family": "en_055"
+  },
+  {
+    "id": "en_056",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "Brushing my teeth every morning is a ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "habit",
+      "dream",
+      "rule",
+      "story"
+    ],
+    "why": "habit는 ‘습관’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_056"
+  },
+  {
+    "id": "en_057",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘reason’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "이유",
+      "미래",
+      "도서관",
+      "여행"
+    ],
+    "why": "reason는 ‘이유’라는 뜻입니다.",
+    "family": "en_057"
+  },
+  {
+    "id": "en_058",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "What is the ___ for your absence?\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "reason",
+      "place",
+      "time",
+      "price"
+    ],
+    "why": "reason는 ‘이유’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_058"
+  },
+  {
+    "id": "en_059",
+    "level": "1",
+    "cat": "어휘",
+    "q": "‘future’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "미래",
+      "날씨",
+      "이웃",
+      "표"
+    ],
+    "why": "future는 ‘미래’라는 뜻입니다.",
+    "family": "en_059"
+  },
+  {
+    "id": "en_060",
+    "level": "1",
+    "cat": "빈칸",
+    "q": "I hope to become a doctor in the ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "future",
+      "past",
+      "morning",
+      "kitchen"
+    ],
+    "why": "future는 ‘미래’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_060"
+  },
+  {
+    "id": "en_061",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘improve’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "향상시키다",
+      "보호하다",
+      "설명하다",
+      "준비하다"
+    ],
+    "why": "improve는 ‘향상시키다’라는 뜻입니다.",
+    "family": "en_061"
+  },
+  {
+    "id": "en_062",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Regular practice can ___ your speaking skills.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "improve",
+      "reduce",
+      "hide",
+      "replace"
+    ],
+    "why": "improve는 ‘향상시키다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_062"
+  },
+  {
+    "id": "en_063",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘protect’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "보호하다",
+      "비교하다",
+      "줄이다",
+      "포함하다"
+    ],
+    "why": "protect는 ‘보호하다’라는 뜻입니다.",
+    "family": "en_063"
+  },
+  {
+    "id": "en_064",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Wear a helmet to ___ your head.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "protect",
+      "damage",
+      "examine",
+      "shake"
+    ],
+    "why": "protect는 ‘보호하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_064"
+  },
+  {
+    "id": "en_065",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘compare’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "비교하다",
+      "설명하다",
+      "제안하다",
+      "예방하다"
+    ],
+    "why": "compare는 ‘비교하다’라는 뜻입니다.",
+    "family": "en_065"
+  },
+  {
+    "id": "en_066",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Let's ___ the prices of these two phones.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "compare",
+      "deliver",
+      "repair",
+      "collect"
+    ],
+    "why": "compare는 ‘비교하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_066"
+  },
+  {
+    "id": "en_067",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘explain’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "설명하다",
+      "줄이다",
+      "준비하다",
+      "발견하다"
+    ],
+    "why": "explain는 ‘설명하다’라는 뜻입니다.",
+    "family": "en_067"
+  },
+  {
+    "id": "en_068",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Could you ___ why this answer is correct?\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "explain",
+      "guess",
+      "repeat",
+      "record"
+    ],
+    "why": "explain는 ‘설명하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_068"
+  },
+  {
+    "id": "en_069",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘reduce’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "줄이다",
+      "제안하다",
+      "포함하다",
+      "향상시키다"
+    ],
+    "why": "reduce는 ‘줄이다’라는 뜻입니다.",
+    "family": "en_069"
+  },
+  {
+    "id": "en_070",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "We should ___ the amount of plastic we use.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "reduce",
+      "increase",
+      "measure",
+      "divide"
+    ],
+    "why": "reduce는 ‘줄이다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_070"
+  },
+  {
+    "id": "en_071",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘suggest’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "제안하다",
+      "준비하다",
+      "예방하다",
+      "보호하다"
+    ],
+    "why": "suggest는 ‘제안하다’라는 뜻입니다.",
+    "family": "en_071"
+  },
+  {
+    "id": "en_072",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Can you ___ a better way to solve this problem?\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "suggest",
+      "refuse",
+      "follow",
+      "avoid"
+    ],
+    "why": "suggest는 ‘제안하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_072"
+  },
+  {
+    "id": "en_073",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘prepare’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "준비하다",
+      "포함하다",
+      "발견하다",
+      "비교하다"
+    ],
+    "why": "prepare는 ‘준비하다’라는 뜻입니다.",
+    "family": "en_073"
+  },
+  {
+    "id": "en_074",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "We must ___ for tomorrow's presentation.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "prepare",
+      "cancel",
+      "forget",
+      "delay"
+    ],
+    "why": "prepare는 ‘준비하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_074"
+  },
+  {
+    "id": "en_075",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘include’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "포함하다",
+      "예방하다",
+      "향상시키다",
+      "설명하다"
+    ],
+    "why": "include는 ‘포함하다’라는 뜻입니다.",
+    "family": "en_075"
+  },
+  {
+    "id": "en_076",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "The price will ___ breakfast and dinner.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "include",
+      "exclude",
+      "raise",
+      "change"
+    ],
+    "why": "include는 ‘포함하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_076"
+  },
+  {
+    "id": "en_077",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘prevent’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "예방하다",
+      "발견하다",
+      "보호하다",
+      "줄이다"
+    ],
+    "why": "prevent는 ‘예방하다’라는 뜻입니다.",
+    "family": "en_077"
+  },
+  {
+    "id": "en_078",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Washing hands helps ___ the spread of disease.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "prevent",
+      "cause",
+      "observe",
+      "report"
+    ],
+    "why": "prevent는 ‘예방하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_078"
+  },
+  {
+    "id": "en_079",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘discover’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "발견하다",
+      "향상시키다",
+      "비교하다",
+      "제안하다"
+    ],
+    "why": "discover는 ‘발견하다’라는 뜻입니다.",
+    "family": "en_079"
+  },
+  {
+    "id": "en_080",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Scientists hope to ___ a new species.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "discover",
+      "invent",
+      "hide",
+      "borrow"
+    ],
+    "why": "discover는 ‘발견하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_080"
+  },
+  {
+    "id": "en_081",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘patient’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "참을성 있는",
+      "가치 있는",
+      "가능한",
+      "호기심이 많은"
+    ],
+    "why": "patient는 ‘참을성 있는’라는 뜻입니다.",
+    "family": "en_081"
+  },
+  {
+    "id": "en_082",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Please be ___ while the computer loads.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "patient",
+      "impatient",
+      "careless",
+      "proud"
+    ],
+    "why": "patient는 ‘참을성 있는’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_082"
+  },
+  {
+    "id": "en_083",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘valuable’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "가치 있는",
+      "비슷한",
+      "책임이 있는",
+      "편리한"
+    ],
+    "why": "valuable는 ‘가치 있는’라는 뜻입니다.",
+    "family": "en_083"
+  },
+  {
+    "id": "en_084",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Her advice was extremely ___ to our team.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "valuable",
+      "worthless",
+      "ordinary",
+      "noisy"
+    ],
+    "why": "valuable는 ‘가치 있는’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_084"
+  },
+  {
+    "id": "en_085",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘similar’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "비슷한",
+      "가능한",
+      "독립적인",
+      "필요한"
+    ],
+    "why": "similar는 ‘비슷한’라는 뜻입니다.",
+    "family": "en_085"
+  },
+  {
+    "id": "en_086",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "The twins have very ___ voices.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "similar",
+      "opposite",
+      "unrelated",
+      "unequal"
+    ],
+    "why": "similar는 ‘비슷한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_086"
+  },
+  {
+    "id": "en_087",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘possible’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "가능한",
+      "책임이 있는",
+      "호기심이 많은",
+      "편안한"
+    ],
+    "why": "possible는 ‘가능한’라는 뜻입니다.",
+    "family": "en_087"
+  },
+  {
+    "id": "en_088",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Is it ___ to finish by Friday?\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "possible",
+      "impossible",
+      "unnecessary",
+      "usual"
+    ],
+    "why": "possible는 ‘가능한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_088"
+  },
+  {
+    "id": "en_089",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘responsible’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "책임이 있는",
+      "독립적인",
+      "편리한",
+      "참을성 있는"
+    ],
+    "why": "responsible는 ‘책임이 있는’라는 뜻입니다.",
+    "family": "en_089"
+  },
+  {
+    "id": "en_090",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Who is ___ for cleaning this room?\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "responsible",
+      "famous",
+      "ready",
+      "absent"
+    ],
+    "why": "responsible는 ‘책임이 있는’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_090"
+  },
+  {
+    "id": "en_091",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘independent’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "독립적인",
+      "호기심이 많은",
+      "필요한",
+      "가치 있는"
+    ],
+    "why": "independent는 ‘독립적인’라는 뜻입니다.",
+    "family": "en_091"
+  },
+  {
+    "id": "en_092",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "She makes decisions on her own and is very ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "independent",
+      "dependent",
+      "careless",
+      "anxious"
+    ],
+    "why": "independent는 ‘독립적인’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_092"
+  },
+  {
+    "id": "en_093",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘curious’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "호기심이 많은",
+      "편리한",
+      "편안한",
+      "비슷한"
+    ],
+    "why": "curious는 ‘호기심이 많은’라는 뜻입니다.",
+    "family": "en_093"
+  },
+  {
+    "id": "en_094",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "The child was ___ about how the machine worked.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "curious",
+      "indifferent",
+      "ashamed",
+      "angry"
+    ],
+    "why": "curious는 ‘호기심이 많은’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_094"
+  },
+  {
+    "id": "en_095",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘convenient’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "편리한",
+      "필요한",
+      "참을성 있는",
+      "가능한"
+    ],
+    "why": "convenient는 ‘편리한’라는 뜻입니다.",
+    "family": "en_095"
+  },
+  {
+    "id": "en_096",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Online booking is ___ because it saves time.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "convenient",
+      "inconvenient",
+      "rare",
+      "expensive"
+    ],
+    "why": "convenient는 ‘편리한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_096"
+  },
+  {
+    "id": "en_097",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘necessary’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "필요한",
+      "편안한",
+      "가치 있는",
+      "책임이 있는"
+    ],
+    "why": "necessary는 ‘필요한’라는 뜻입니다.",
+    "family": "en_097"
+  },
+  {
+    "id": "en_098",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "A passport is ___ for this international trip.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "necessary",
+      "optional",
+      "useless",
+      "ordinary"
+    ],
+    "why": "necessary는 ‘필요한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_098"
+  },
+  {
+    "id": "en_099",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘comfortable’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "편안한",
+      "참을성 있는",
+      "비슷한",
+      "독립적인"
+    ],
+    "why": "comfortable는 ‘편안한’라는 뜻입니다.",
+    "family": "en_099"
+  },
+  {
+    "id": "en_100",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "This soft chair is very ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "comfortable",
+      "uncomfortable",
+      "sharp",
+      "rough"
+    ],
+    "why": "comfortable는 ‘편안한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_100"
+  },
+  {
+    "id": "en_101",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘environment’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "환경",
+      "경험",
+      "결정",
+      "관계"
+    ],
+    "why": "environment는 ‘환경’라는 뜻입니다.",
+    "family": "en_101"
+  },
+  {
+    "id": "en_102",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Recycling helps protect the ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "environment",
+      "schedule",
+      "recipe",
+      "language"
+    ],
+    "why": "environment는 ‘환경’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_102"
+  },
+  {
+    "id": "en_103",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘experience’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "경험",
+      "기회",
+      "목적",
+      "문화"
+    ],
+    "why": "experience는 ‘경험’라는 뜻입니다.",
+    "family": "en_103"
+  },
+  {
+    "id": "en_104",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Working abroad was an unforgettable ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "experience",
+      "instruction",
+      "object",
+      "measurement"
+    ],
+    "why": "experience는 ‘경험’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_104"
+  },
+  {
+    "id": "en_105",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘opportunity’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "기회",
+      "결정",
+      "진전",
+      "자원"
+    ],
+    "why": "opportunity는 ‘기회’라는 뜻입니다.",
+    "family": "en_105"
+  },
+  {
+    "id": "en_106",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "This contest is a great ___ to show your talent.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "opportunity",
+      "difficulty",
+      "obstacle",
+      "limit"
+    ],
+    "why": "opportunity는 ‘기회’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_106"
+  },
+  {
+    "id": "en_107",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘decision’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "결정",
+      "목적",
+      "관계",
+      "해결책"
+    ],
+    "why": "decision는 ‘결정’라는 뜻입니다.",
+    "family": "en_107"
+  },
+  {
+    "id": "en_108",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "After thinking carefully, she made a final ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "decision",
+      "mistake",
+      "question",
+      "request"
+    ],
+    "why": "decision는 ‘결정’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_108"
+  },
+  {
+    "id": "en_109",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘purpose’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "목적",
+      "진전",
+      "문화",
+      "환경"
+    ],
+    "why": "purpose는 ‘목적’라는 뜻입니다.",
+    "family": "en_109"
+  },
+  {
+    "id": "en_110",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "What is the main ___ of this meeting?\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "purpose",
+      "price",
+      "location",
+      "temperature"
+    ],
+    "why": "purpose는 ‘목적’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_110"
+  },
+  {
+    "id": "en_111",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘progress’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "진전",
+      "관계",
+      "자원",
+      "경험"
+    ],
+    "why": "progress는 ‘진전’라는 뜻입니다.",
+    "family": "en_111"
+  },
+  {
+    "id": "en_112",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "You have made great ___ in learning English.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "progress",
+      "damage",
+      "noise",
+      "confusion"
+    ],
+    "why": "progress는 ‘진전’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_112"
+  },
+  {
+    "id": "en_113",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘relationship’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "관계",
+      "문화",
+      "해결책",
+      "기회"
+    ],
+    "why": "relationship는 ‘관계’라는 뜻입니다.",
+    "family": "en_113"
+  },
+  {
+    "id": "en_114",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Trust is important in a good ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "relationship",
+      "experiment",
+      "competition",
+      "journey"
+    ],
+    "why": "relationship는 ‘관계’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_114"
+  },
+  {
+    "id": "en_115",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘culture’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "문화",
+      "자원",
+      "환경",
+      "결정"
+    ],
+    "why": "culture는 ‘문화’라는 뜻입니다.",
+    "family": "en_115"
+  },
+  {
+    "id": "en_116",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Food and traditions are part of a country's ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "culture",
+      "population",
+      "weather",
+      "border"
+    ],
+    "why": "culture는 ‘문화’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_116"
+  },
+  {
+    "id": "en_117",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘resource’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "자원",
+      "해결책",
+      "경험",
+      "목적"
+    ],
+    "why": "resource는 ‘자원’라는 뜻입니다.",
+    "family": "en_117"
+  },
+  {
+    "id": "en_118",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "Water is an essential natural ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "resource",
+      "method",
+      "opinion",
+      "habit"
+    ],
+    "why": "resource는 ‘자원’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_118"
+  },
+  {
+    "id": "en_119",
+    "level": "2",
+    "cat": "어휘",
+    "q": "‘solution’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "해결책",
+      "환경",
+      "기회",
+      "진전"
+    ],
+    "why": "solution는 ‘해결책’라는 뜻입니다.",
+    "family": "en_119"
+  },
+  {
+    "id": "en_120",
+    "level": "2",
+    "cat": "빈칸",
+    "q": "We need to find a ___ to this problem.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "solution",
+      "cause",
+      "description",
+      "example"
+    ],
+    "why": "solution는 ‘해결책’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_120"
+  },
+  {
+    "id": "en_121",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘assume’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "가정하다",
+      "정당화하다",
+      "유지하다",
+      "기여하다"
+    ],
+    "why": "assume는 ‘가정하다’라는 뜻입니다.",
+    "family": "en_121"
+  },
+  {
+    "id": "en_122",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Without evidence, we should not ___ that he is guilty.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "assume",
+      "prove",
+      "announce",
+      "observe"
+    ],
+    "why": "assume는 ‘가정하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_122"
+  },
+  {
+    "id": "en_123",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘justify’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "정당화하다",
+      "해석하다",
+      "평가하다",
+      "적응하다"
+    ],
+    "why": "justify는 ‘정당화하다’라는 뜻입니다.",
+    "family": "en_123"
+  },
+  {
+    "id": "en_124",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Can you ___ your decision with evidence?\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "justify",
+      "hide",
+      "reverse",
+      "repeat"
+    ],
+    "why": "justify는 ‘정당화하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_124"
+  },
+  {
+    "id": "en_125",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘interpret’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "해석하다",
+      "유지하다",
+      "구별하다",
+      "강조하다"
+    ],
+    "why": "interpret는 ‘해석하다’라는 뜻입니다.",
+    "family": "en_125"
+  },
+  {
+    "id": "en_126",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Readers may ___ the poem in different ways.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "interpret",
+      "publish",
+      "copy",
+      "translate"
+    ],
+    "why": "interpret는 ‘해석하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_126"
+  },
+  {
+    "id": "en_127",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘maintain’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "유지하다",
+      "평가하다",
+      "기여하다",
+      "해결하다"
+    ],
+    "why": "maintain는 ‘유지하다’라는 뜻입니다.",
+    "family": "en_127"
+  },
+  {
+    "id": "en_128",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Exercise helps ___ good health over time.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "maintain",
+      "destroy",
+      "ignore",
+      "forget"
+    ],
+    "why": "maintain는 ‘유지하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_128"
+  },
+  {
+    "id": "en_129",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘evaluate’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "평가하다",
+      "구별하다",
+      "적응하다",
+      "가정하다"
+    ],
+    "why": "evaluate는 ‘평가하다’라는 뜻입니다.",
+    "family": "en_129"
+  },
+  {
+    "id": "en_130",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "We must ___ the quality of the evidence.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "evaluate",
+      "invent",
+      "remove",
+      "deliver"
+    ],
+    "why": "evaluate는 ‘평가하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_130"
+  },
+  {
+    "id": "en_131",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘distinguish’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "구별하다",
+      "기여하다",
+      "강조하다",
+      "정당화하다"
+    ],
+    "why": "distinguish는 ‘구별하다’라는 뜻입니다.",
+    "family": "en_131"
+  },
+  {
+    "id": "en_132",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "It is important to ___ facts from opinions.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "distinguish",
+      "combine",
+      "replace",
+      "collect"
+    ],
+    "why": "distinguish는 ‘구별하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_132"
+  },
+  {
+    "id": "en_133",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘contribute’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "기여하다",
+      "적응하다",
+      "해결하다",
+      "해석하다"
+    ],
+    "why": "contribute는 ‘기여하다’라는 뜻입니다.",
+    "family": "en_133"
+  },
+  {
+    "id": "en_134",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Everyone can ___ to the success of the project.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "contribute",
+      "object",
+      "escape",
+      "belong"
+    ],
+    "why": "contribute는 ‘기여하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_134"
+  },
+  {
+    "id": "en_135",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘adapt’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "적응하다",
+      "강조하다",
+      "가정하다",
+      "유지하다"
+    ],
+    "why": "adapt는 ‘적응하다’라는 뜻입니다.",
+    "family": "en_135"
+  },
+  {
+    "id": "en_136",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Animals must ___ to changes in their environment.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "adapt",
+      "resist",
+      "deny",
+      "announce"
+    ],
+    "why": "adapt는 ‘적응하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_136"
+  },
+  {
+    "id": "en_137",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘emphasize’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "강조하다",
+      "해결하다",
+      "정당화하다",
+      "평가하다"
+    ],
+    "why": "emphasize는 ‘강조하다’라는 뜻입니다.",
+    "family": "en_137"
+  },
+  {
+    "id": "en_138",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "The speaker used repetition to ___ the main point.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "emphasize",
+      "conceal",
+      "omit",
+      "question"
+    ],
+    "why": "emphasize는 ‘강조하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_138"
+  },
+  {
+    "id": "en_139",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘resolve’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "해결하다",
+      "가정하다",
+      "해석하다",
+      "구별하다"
+    ],
+    "why": "resolve는 ‘해결하다’라는 뜻입니다.",
+    "family": "en_139"
+  },
+  {
+    "id": "en_140",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Discussion helped them ___ their conflict.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "resolve",
+      "create",
+      "spread",
+      "ignore"
+    ],
+    "why": "resolve는 ‘해결하다’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_140"
+  },
+  {
+    "id": "en_141",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘reliable’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "신뢰할 수 있는",
+      "중요한",
+      "효율적인",
+      "잠재적인"
+    ],
+    "why": "reliable는 ‘신뢰할 수 있는’라는 뜻입니다.",
+    "family": "en_141"
+  },
+  {
+    "id": "en_142",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "The report uses data from a ___ source.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "reliable",
+      "unreliable",
+      "temporary",
+      "remote"
+    ],
+    "why": "reliable는 ‘신뢰할 수 있는’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_142"
+  },
+  {
+    "id": "en_143",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘significant’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "중요한",
+      "정확한",
+      "유연한",
+      "일시적인"
+    ],
+    "why": "significant는 ‘중요한’라는 뜻입니다.",
+    "family": "en_143"
+  },
+  {
+    "id": "en_144",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "The discovery was a ___ event in medical history.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "significant",
+      "minor",
+      "ordinary",
+      "unrelated"
+    ],
+    "why": "significant는 ‘중요한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_144"
+  },
+  {
+    "id": "en_145",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘accurate’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "정확한",
+      "효율적인",
+      "필수적인",
+      "일관된"
+    ],
+    "why": "accurate는 ‘정확한’라는 뜻입니다.",
+    "family": "en_145"
+  },
+  {
+    "id": "en_146",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "We need ___ measurements, not rough guesses.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "accurate",
+      "inaccurate",
+      "random",
+      "unclear"
+    ],
+    "why": "accurate는 ‘정확한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_146"
+  },
+  {
+    "id": "en_147",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘efficient’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "효율적인",
+      "유연한",
+      "잠재적인",
+      "적절한"
+    ],
+    "why": "efficient는 ‘효율적인’라는 뜻입니다.",
+    "family": "en_147"
+  },
+  {
+    "id": "en_148",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "This method is ___ because it saves time and energy.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "efficient",
+      "inefficient",
+      "complex",
+      "slow"
+    ],
+    "why": "efficient는 ‘효율적인’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_148"
+  },
+  {
+    "id": "en_149",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘flexible’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "유연한",
+      "필수적인",
+      "일시적인",
+      "신뢰할 수 있는"
+    ],
+    "why": "flexible는 ‘유연한’라는 뜻입니다.",
+    "family": "en_149"
+  },
+  {
+    "id": "en_150",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Our schedule is ___ enough to change when needed.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "flexible",
+      "fixed",
+      "strict",
+      "permanent"
+    ],
+    "why": "flexible는 ‘유연한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_150"
+  },
+  {
+    "id": "en_151",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘essential’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "필수적인",
+      "잠재적인",
+      "일관된",
+      "중요한"
+    ],
+    "why": "essential는 ‘필수적인’라는 뜻입니다.",
+    "family": "en_151"
+  },
+  {
+    "id": "en_152",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Clean water is ___ for human survival.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "essential",
+      "optional",
+      "irrelevant",
+      "unusual"
+    ],
+    "why": "essential는 ‘필수적인’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_152"
+  },
+  {
+    "id": "en_153",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘potential’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "잠재적인",
+      "일시적인",
+      "적절한",
+      "정확한"
+    ],
+    "why": "potential는 ‘잠재적인’라는 뜻입니다.",
+    "family": "en_153"
+  },
+  {
+    "id": "en_154",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "The plan has ___ risks that may appear later.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "potential",
+      "actual",
+      "previous",
+      "visible"
+    ],
+    "why": "potential는 ‘잠재적인’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_154"
+  },
+  {
+    "id": "en_155",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘temporary’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "일시적인",
+      "일관된",
+      "신뢰할 수 있는",
+      "효율적인"
+    ],
+    "why": "temporary는 ‘일시적인’라는 뜻입니다.",
+    "family": "en_155"
+  },
+  {
+    "id": "en_156",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "The road closure is ___ and will end tomorrow.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "temporary",
+      "permanent",
+      "annual",
+      "frequent"
+    ],
+    "why": "temporary는 ‘일시적인’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_156"
+  },
+  {
+    "id": "en_157",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘consistent’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "일관된",
+      "적절한",
+      "중요한",
+      "유연한"
+    ],
+    "why": "consistent는 ‘일관된’라는 뜻입니다.",
+    "family": "en_157"
+  },
+  {
+    "id": "en_158",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Her results were ___ across all five trials.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "consistent",
+      "contradictory",
+      "random",
+      "uneven"
+    ],
+    "why": "consistent는 ‘일관된’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_158"
+  },
+  {
+    "id": "en_159",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘appropriate’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "적절한",
+      "신뢰할 수 있는",
+      "정확한",
+      "필수적인"
+    ],
+    "why": "appropriate는 ‘적절한’라는 뜻입니다.",
+    "family": "en_159"
+  },
+  {
+    "id": "en_160",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Choose language that is ___ for a formal letter.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "appropriate",
+      "informal",
+      "irrelevant",
+      "offensive"
+    ],
+    "why": "appropriate는 ‘적절한’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_160"
+  },
+  {
+    "id": "en_161",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘evidence’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "증거",
+      "결과",
+      "가정",
+      "장애물"
+    ],
+    "why": "evidence는 ‘증거’라는 뜻입니다.",
+    "family": "en_161"
+  },
+  {
+    "id": "en_162",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "The scientist presented ___ to support the claim.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "evidence",
+      "rumor",
+      "guess",
+      "preference"
+    ],
+    "why": "evidence는 ‘증거’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_162"
+  },
+  {
+    "id": "en_163",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘consequence’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "결과",
+      "관점",
+      "대안",
+      "우선순위"
+    ],
+    "why": "consequence는 ‘결과’라는 뜻입니다.",
+    "family": "en_163"
+  },
+  {
+    "id": "en_164",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "A possible ___ of pollution is poor health.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "consequence",
+      "cause",
+      "goal",
+      "method"
+    ],
+    "why": "consequence는 ‘결과’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_164"
+  },
+  {
+    "id": "en_165",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘perspective’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "관점",
+      "가정",
+      "이점",
+      "대조"
+    ],
+    "why": "perspective는 ‘관점’라는 뜻입니다.",
+    "family": "en_165"
+  },
+  {
+    "id": "en_166",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Try to see the issue from another person's ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "perspective",
+      "address",
+      "habit",
+      "position"
+    ],
+    "why": "perspective는 ‘관점’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_166"
+  },
+  {
+    "id": "en_167",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘assumption’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "가정",
+      "대안",
+      "장애물",
+      "영향"
+    ],
+    "why": "assumption는 ‘가정’라는 뜻입니다.",
+    "family": "en_167"
+  },
+  {
+    "id": "en_168",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "The argument rests on an untested ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "assumption",
+      "conclusion",
+      "measurement",
+      "proof"
+    ],
+    "why": "assumption는 ‘가정’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_168"
+  },
+  {
+    "id": "en_169",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘alternative’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "대안",
+      "이점",
+      "우선순위",
+      "증거"
+    ],
+    "why": "alternative는 ‘대안’라는 뜻입니다.",
+    "family": "en_169"
+  },
+  {
+    "id": "en_170",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "If this plan fails, we need an ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "alternative",
+      "obstacle",
+      "excuse",
+      "example"
+    ],
+    "why": "alternative는 ‘대안’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_170"
+  },
+  {
+    "id": "en_171",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘benefit’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "이점",
+      "장애물",
+      "대조",
+      "결과"
+    ],
+    "why": "benefit는 ‘이점’라는 뜻입니다.",
+    "family": "en_171"
+  },
+  {
+    "id": "en_172",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "One major ___ of exercise is better health.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "benefit",
+      "drawback",
+      "expense",
+      "risk"
+    ],
+    "why": "benefit는 ‘이점’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_172"
+  },
+  {
+    "id": "en_173",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘obstacle’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "장애물",
+      "우선순위",
+      "영향",
+      "관점"
+    ],
+    "why": "obstacle는 ‘장애물’라는 뜻입니다.",
+    "family": "en_173"
+  },
+  {
+    "id": "en_174",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Lack of funding was the main ___ to progress.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "obstacle",
+      "advantage",
+      "resource",
+      "reward"
+    ],
+    "why": "obstacle는 ‘장애물’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_174"
+  },
+  {
+    "id": "en_175",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘priority’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "우선순위",
+      "대조",
+      "증거",
+      "가정"
+    ],
+    "why": "priority는 ‘우선순위’라는 뜻입니다.",
+    "family": "en_175"
+  },
+  {
+    "id": "en_176",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "Safety must be our highest ___.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "priority",
+      "expense",
+      "option",
+      "habit"
+    ],
+    "why": "priority는 ‘우선순위’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_176"
+  },
+  {
+    "id": "en_177",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘contrast’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "대조",
+      "영향",
+      "결과",
+      "대안"
+    ],
+    "why": "contrast는 ‘대조’라는 뜻입니다.",
+    "family": "en_177"
+  },
+  {
+    "id": "en_178",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "The essay shows a clear ___ between the two views.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "contrast",
+      "agreement",
+      "similarity",
+      "connection"
+    ],
+    "why": "contrast는 ‘대조’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_178"
+  },
+  {
+    "id": "en_179",
+    "level": "3",
+    "cat": "어휘",
+    "q": "‘impact’의 뜻으로 가장 알맞은 것은?",
+    "options": [
+      "영향",
+      "증거",
+      "관점",
+      "이점"
+    ],
+    "why": "impact는 ‘영향’라는 뜻입니다.",
+    "family": "en_179"
+  },
+  {
+    "id": "en_180",
+    "level": "3",
+    "cat": "빈칸",
+    "q": "The new law had a major ___ on local businesses.\n빈칸에 가장 알맞은 단어는?",
+    "options": [
+      "impact",
+      "origin",
+      "definition",
+      "description"
+    ],
+    "why": "impact는 ‘영향’라는 뜻으로 문맥에 알맞습니다.",
+    "family": "en_180"
+  },
+  {
+    "id": "en_181",
+    "level": "1",
+    "cat": "문법",
+    "q": "She ___ soccer every Sunday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "plays",
+      "play",
+      "playing",
+      "to play"
+    ],
+    "why": "3인칭 단수 현재형에는 -s를 붙입니다.",
+    "family": "en_181"
+  },
+  {
+    "id": "en_182",
+    "level": "1",
+    "cat": "문법",
+    "q": "My brother ___ soccer every Sunday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "plays",
+      "play",
+      "playing",
+      "to play"
+    ],
+    "why": "3인칭 단수 현재형에는 -s를 붙입니다.",
+    "family": "en_182"
+  },
+  {
+    "id": "en_183",
+    "level": "1",
+    "cat": "문법",
+    "q": "Tom ___ soccer every Sunday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "plays",
+      "play",
+      "playing",
+      "to play"
+    ],
+    "why": "3인칭 단수 현재형에는 -s를 붙입니다.",
+    "family": "en_183"
+  },
+  {
+    "id": "en_184",
+    "level": "1",
+    "cat": "문법",
+    "q": "We ___ ready now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "why": "복수 주어에는 are를 씁니다.",
+    "family": "en_184"
+  },
+  {
+    "id": "en_185",
+    "level": "1",
+    "cat": "문법",
+    "q": "They ___ ready now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "why": "복수 주어에는 are를 씁니다.",
+    "family": "en_185"
+  },
+  {
+    "id": "en_186",
+    "level": "1",
+    "cat": "문법",
+    "q": "My friends ___ ready now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "why": "복수 주어에는 are를 씁니다.",
+    "family": "en_186"
+  },
+  {
+    "id": "en_187",
+    "level": "1",
+    "cat": "문법",
+    "q": "I ___ my room yesterday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "cleaned",
+      "clean",
+      "cleans",
+      "cleaning"
+    ],
+    "why": "yesterday는 과거 시제를 나타냅니다.",
+    "family": "en_187"
+  },
+  {
+    "id": "en_188",
+    "level": "1",
+    "cat": "문법",
+    "q": "She ___ her room yesterday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "cleaned",
+      "clean",
+      "cleans",
+      "cleaning"
+    ],
+    "why": "yesterday는 과거 시제를 나타냅니다.",
+    "family": "en_188"
+  },
+  {
+    "id": "en_189",
+    "level": "1",
+    "cat": "문법",
+    "q": "They ___ their room yesterday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "cleaned",
+      "clean",
+      "cleans",
+      "cleaning"
+    ],
+    "why": "yesterday는 과거 시제를 나타냅니다.",
+    "family": "en_189"
+  },
+  {
+    "id": "en_190",
+    "level": "1",
+    "cat": "문법",
+    "q": "Look! The boy ___ running.\n빈칸에 알맞은 것은?",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "why": "단수 주어의 현재진행형은 is + -ing입니다.",
+    "family": "en_190"
+  },
+  {
+    "id": "en_191",
+    "level": "1",
+    "cat": "문법",
+    "q": "Look! Mina ___ dancing.\n빈칸에 알맞은 것은?",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "why": "단수 주어의 현재진행형은 is + -ing입니다.",
+    "family": "en_191"
+  },
+  {
+    "id": "en_192",
+    "level": "1",
+    "cat": "문법",
+    "q": "Look! The dog ___ barking.\n빈칸에 알맞은 것은?",
+    "options": [
+      "is",
+      "are",
+      "am",
+      "be"
+    ],
+    "why": "단수 주어의 현재진행형은 is + -ing입니다.",
+    "family": "en_192"
+  },
+  {
+    "id": "en_193",
+    "level": "1",
+    "cat": "문법",
+    "q": "Can you ___ a bike?\n빈칸에 알맞은 것은?",
+    "options": [
+      "ride",
+      "rides",
+      "riding",
+      "to ride"
+    ],
+    "why": "조동사 can 뒤에는 동사원형을 씁니다.",
+    "family": "en_193"
+  },
+  {
+    "id": "en_194",
+    "level": "1",
+    "cat": "문법",
+    "q": "Can she ___ a horse?\n빈칸에 알맞은 것은?",
+    "options": [
+      "ride",
+      "rides",
+      "riding",
+      "to ride"
+    ],
+    "why": "조동사 can 뒤에는 동사원형을 씁니다.",
+    "family": "en_194"
+  },
+  {
+    "id": "en_195",
+    "level": "1",
+    "cat": "문법",
+    "q": "Can they ___ a scooter?\n빈칸에 알맞은 것은?",
+    "options": [
+      "ride",
+      "rides",
+      "riding",
+      "to ride"
+    ],
+    "why": "조동사 can 뒤에는 동사원형을 씁니다.",
+    "family": "en_195"
+  },
+  {
+    "id": "en_196",
+    "level": "1",
+    "cat": "문법",
+    "q": "There ___ two apples on the table.\n빈칸에 알맞은 것은?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "why": "뒤에 복수 명사가 오므로 are가 알맞습니다.",
+    "family": "en_196"
+  },
+  {
+    "id": "en_197",
+    "level": "1",
+    "cat": "문법",
+    "q": "There ___ three chairs in the room.\n빈칸에 알맞은 것은?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "why": "뒤에 복수 명사가 오므로 are가 알맞습니다.",
+    "family": "en_197"
+  },
+  {
+    "id": "en_198",
+    "level": "1",
+    "cat": "문법",
+    "q": "There ___ many books here.\n빈칸에 알맞은 것은?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "why": "뒤에 복수 명사가 오므로 are가 알맞습니다.",
+    "family": "en_198"
+  },
+  {
+    "id": "en_199",
+    "level": "1",
+    "cat": "문법",
+    "q": "This is ___ umbrella.\n빈칸에 알맞은 것은?",
+    "options": [
+      "an",
+      "a",
+      "many",
+      "two"
+    ],
+    "why": "모음 소리로 시작하는 단수 명사 앞에는 an을 씁니다.",
+    "family": "en_199"
+  },
+  {
+    "id": "en_200",
+    "level": "1",
+    "cat": "문법",
+    "q": "She ate ___ apple.\n빈칸에 알맞은 것은?",
+    "options": [
+      "an",
+      "a",
+      "many",
+      "two"
+    ],
+    "why": "모음 소리로 시작하는 단수 명사 앞에는 an을 씁니다.",
+    "family": "en_200"
+  },
+  {
+    "id": "en_201",
+    "level": "1",
+    "cat": "문법",
+    "q": "He saw ___ elephant.\n빈칸에 알맞은 것은?",
+    "options": [
+      "an",
+      "a",
+      "many",
+      "two"
+    ],
+    "why": "모음 소리로 시작하는 단수 명사 앞에는 an을 씁니다.",
+    "family": "en_201"
+  },
+  {
+    "id": "en_202",
+    "level": "1",
+    "cat": "문법",
+    "q": "___ open the window. It is cold.\n빈칸에 알맞은 것은?",
+    "options": [
+      "Don’t",
+      "Doesn’t",
+      "Isn’t",
+      "Aren’t"
+    ],
+    "why": "부정 명령문은 Don’t + 동사원형입니다.",
+    "family": "en_202"
+  },
+  {
+    "id": "en_203",
+    "level": "1",
+    "cat": "문법",
+    "q": "___ touch that hot pan.\n빈칸에 알맞은 것은?",
+    "options": [
+      "Don’t",
+      "Doesn’t",
+      "Isn’t",
+      "Aren’t"
+    ],
+    "why": "부정 명령문은 Don’t + 동사원형입니다.",
+    "family": "en_203"
+  },
+  {
+    "id": "en_204",
+    "level": "1",
+    "cat": "문법",
+    "q": "___ run in the hallway.\n빈칸에 알맞은 것은?",
+    "options": [
+      "Don’t",
+      "Doesn’t",
+      "Isn’t",
+      "Aren’t"
+    ],
+    "why": "부정 명령문은 Don’t + 동사원형입니다.",
+    "family": "en_204"
+  },
+  {
+    "id": "en_205",
+    "level": "1",
+    "cat": "문법",
+    "q": "I have two ___.\n빈칸에 알맞은 것은?",
+    "options": [
+      "boxes",
+      "box",
+      "boxs",
+      "boxies"
+    ],
+    "why": "box의 복수형은 boxes입니다.",
+    "family": "en_205"
+  },
+  {
+    "id": "en_206",
+    "level": "1",
+    "cat": "문법",
+    "q": "She bought three ___.\n빈칸에 알맞은 것은?",
+    "options": [
+      "boxes",
+      "box",
+      "boxs",
+      "boxies"
+    ],
+    "why": "box의 복수형은 boxes입니다.",
+    "family": "en_206"
+  },
+  {
+    "id": "en_207",
+    "level": "1",
+    "cat": "문법",
+    "q": "There are five ___.\n빈칸에 알맞은 것은?",
+    "options": [
+      "boxes",
+      "box",
+      "boxs",
+      "boxies"
+    ],
+    "why": "box의 복수형은 boxes입니다.",
+    "family": "en_207"
+  },
+  {
+    "id": "en_208",
+    "level": "1",
+    "cat": "문법",
+    "q": "___ is your birthday? In May.\n빈칸에 알맞은 것은?",
+    "options": [
+      "When",
+      "Where",
+      "Who",
+      "Why"
+    ],
+    "why": "시간을 묻는 의문사는 When입니다.",
+    "family": "en_208"
+  },
+  {
+    "id": "en_209",
+    "level": "1",
+    "cat": "문법",
+    "q": "___ does school start? At nine.\n빈칸에 알맞은 것은?",
+    "options": [
+      "When",
+      "Where",
+      "Who",
+      "Why"
+    ],
+    "why": "시간을 묻는 의문사는 When입니다.",
+    "family": "en_209"
+  },
+  {
+    "id": "en_210",
+    "level": "1",
+    "cat": "문법",
+    "q": "___ did you arrive? Yesterday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "When",
+      "Where",
+      "Who",
+      "Why"
+    ],
+    "why": "시간을 묻는 의문사는 When입니다.",
+    "family": "en_210"
+  },
+  {
+    "id": "en_211",
+    "level": "2",
+    "cat": "문법",
+    "q": "She enjoys ___ novels.\n빈칸에 알맞은 것은?",
+    "options": [
+      "reading",
+      "to read",
+      "read",
+      "reads"
+    ],
+    "why": "enjoy의 목적어는 동명사입니다.",
+    "family": "en_211"
+  },
+  {
+    "id": "en_212",
+    "level": "2",
+    "cat": "문법",
+    "q": "He enjoys ___ comics.\n빈칸에 알맞은 것은?",
+    "options": [
+      "reading",
+      "to read",
+      "read",
+      "reads"
+    ],
+    "why": "enjoy의 목적어는 동명사입니다.",
+    "family": "en_212"
+  },
+  {
+    "id": "en_213",
+    "level": "2",
+    "cat": "문법",
+    "q": "They enjoy ___ stories.\n빈칸에 알맞은 것은?",
+    "options": [
+      "reading",
+      "to read",
+      "read",
+      "reads"
+    ],
+    "why": "enjoy의 목적어는 동명사입니다.",
+    "family": "en_213"
+  },
+  {
+    "id": "en_214",
+    "level": "2",
+    "cat": "문법",
+    "q": "I decided ___ early.\n빈칸에 알맞은 것은?",
+    "options": [
+      "to leave",
+      "leaving",
+      "leaves",
+      "left"
+    ],
+    "why": "decide 뒤에는 to부정사가 옵니다.",
+    "family": "en_214"
+  },
+  {
+    "id": "en_215",
+    "level": "2",
+    "cat": "문법",
+    "q": "She decided ___ early.\n빈칸에 알맞은 것은?",
+    "options": [
+      "to leave",
+      "leaving",
+      "leaves",
+      "left"
+    ],
+    "why": "decide 뒤에는 to부정사가 옵니다.",
+    "family": "en_215"
+  },
+  {
+    "id": "en_216",
+    "level": "2",
+    "cat": "문법",
+    "q": "They decided ___ early.\n빈칸에 알맞은 것은?",
+    "options": [
+      "to leave",
+      "leaving",
+      "leaves",
+      "left"
+    ],
+    "why": "decide 뒤에는 to부정사가 옵니다.",
+    "family": "en_216"
+  },
+  {
+    "id": "en_217",
+    "level": "2",
+    "cat": "문법",
+    "q": "This bag is ___ than mine.\n빈칸에 알맞은 것은?",
+    "options": [
+      "heavier",
+      "heaviest",
+      "heavy",
+      "more heavier"
+    ],
+    "why": "heavy의 비교급은 heavier입니다.",
+    "family": "en_217"
+  },
+  {
+    "id": "en_218",
+    "level": "2",
+    "cat": "문법",
+    "q": "This box is ___ than that one.\n빈칸에 알맞은 것은?",
+    "options": [
+      "heavier",
+      "heaviest",
+      "heavy",
+      "more heavier"
+    ],
+    "why": "heavy의 비교급은 heavier입니다.",
+    "family": "en_218"
+  },
+  {
+    "id": "en_219",
+    "level": "2",
+    "cat": "문법",
+    "q": "His suitcase is ___ than hers.\n빈칸에 알맞은 것은?",
+    "options": [
+      "heavier",
+      "heaviest",
+      "heavy",
+      "more heavier"
+    ],
+    "why": "heavy의 비교급은 heavier입니다.",
+    "family": "en_219"
+  },
+  {
+    "id": "en_220",
+    "level": "2",
+    "cat": "문법",
+    "q": "The window was ___ yesterday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "broken",
+      "break",
+      "broke",
+      "breaking"
+    ],
+    "why": "수동태는 be동사 + 과거분사입니다.",
+    "family": "en_220"
+  },
+  {
+    "id": "en_221",
+    "level": "2",
+    "cat": "문법",
+    "q": "The vase was ___ yesterday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "broken",
+      "break",
+      "broke",
+      "breaking"
+    ],
+    "why": "수동태는 be동사 + 과거분사입니다.",
+    "family": "en_221"
+  },
+  {
+    "id": "en_222",
+    "level": "2",
+    "cat": "문법",
+    "q": "The glass was ___ yesterday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "broken",
+      "break",
+      "broke",
+      "breaking"
+    ],
+    "why": "수동태는 be동사 + 과거분사입니다.",
+    "family": "en_222"
+  },
+  {
+    "id": "en_223",
+    "level": "2",
+    "cat": "문법",
+    "q": "I have ___ my homework already.\n빈칸에 알맞은 것은?",
+    "options": [
+      "finished",
+      "finish",
+      "finishes",
+      "finishing"
+    ],
+    "why": "현재완료는 have/has + 과거분사입니다.",
+    "family": "en_223"
+  },
+  {
+    "id": "en_224",
+    "level": "2",
+    "cat": "문법",
+    "q": "She has ___ her homework already.\n빈칸에 알맞은 것은?",
+    "options": [
+      "finished",
+      "finish",
+      "finishes",
+      "finishing"
+    ],
+    "why": "현재완료는 have/has + 과거분사입니다.",
+    "family": "en_224"
+  },
+  {
+    "id": "en_225",
+    "level": "2",
+    "cat": "문법",
+    "q": "We have ___ our homework already.\n빈칸에 알맞은 것은?",
+    "options": [
+      "finished",
+      "finish",
+      "finishes",
+      "finishing"
+    ],
+    "why": "현재완료는 have/has + 과거분사입니다.",
+    "family": "en_225"
+  },
+  {
+    "id": "en_226",
+    "level": "2",
+    "cat": "문법",
+    "q": "If it ___ tomorrow, we will stay home.\n빈칸에 알맞은 것은?",
+    "options": [
+      "rains",
+      "will rain",
+      "raining",
+      "rain"
+    ],
+    "why": "조건 부사절에서는 미래 의미에도 현재형을 씁니다.",
+    "family": "en_226"
+  },
+  {
+    "id": "en_227",
+    "level": "2",
+    "cat": "문법",
+    "q": "If it ___ tomorrow, the match will be canceled.\n빈칸에 알맞은 것은?",
+    "options": [
+      "rains",
+      "will rain",
+      "raining",
+      "rain"
+    ],
+    "why": "조건 부사절에서는 미래 의미에도 현재형을 씁니다.",
+    "family": "en_227"
+  },
+  {
+    "id": "en_228",
+    "level": "2",
+    "cat": "문법",
+    "q": "If it ___ tomorrow, bring an umbrella.\n빈칸에 알맞은 것은?",
+    "options": [
+      "rains",
+      "will rain",
+      "raining",
+      "rain"
+    ],
+    "why": "조건 부사절에서는 미래 의미에도 현재형을 씁니다.",
+    "family": "en_228"
+  },
+  {
+    "id": "en_229",
+    "level": "2",
+    "cat": "문법",
+    "q": "This is the ___ book of the three.\n빈칸에 알맞은 것은?",
+    "options": [
+      "most interesting",
+      "more interesting",
+      "interesting",
+      "interest"
+    ],
+    "why": "긴 형용사의 최상급은 most + 형용사입니다.",
+    "family": "en_229"
+  },
+  {
+    "id": "en_230",
+    "level": "2",
+    "cat": "문법",
+    "q": "That is the ___ movie of the three.\n빈칸에 알맞은 것은?",
+    "options": [
+      "most interesting",
+      "more interesting",
+      "interesting",
+      "interest"
+    ],
+    "why": "긴 형용사의 최상급은 most + 형용사입니다.",
+    "family": "en_230"
+  },
+  {
+    "id": "en_231",
+    "level": "2",
+    "cat": "문법",
+    "q": "It is the ___ game of the three.\n빈칸에 알맞은 것은?",
+    "options": [
+      "most interesting",
+      "more interesting",
+      "interesting",
+      "interest"
+    ],
+    "why": "긴 형용사의 최상급은 most + 형용사입니다.",
+    "family": "en_231"
+  },
+  {
+    "id": "en_232",
+    "level": "2",
+    "cat": "문법",
+    "q": "I am interested in ___ pictures.\n빈칸에 알맞은 것은?",
+    "options": [
+      "taking",
+      "take",
+      "to take",
+      "takes"
+    ],
+    "why": "전치사 뒤에 동사가 오면 동명사를 씁니다.",
+    "family": "en_232"
+  },
+  {
+    "id": "en_233",
+    "level": "2",
+    "cat": "문법",
+    "q": "She is good at ___ pictures.\n빈칸에 알맞은 것은?",
+    "options": [
+      "taking",
+      "take",
+      "to take",
+      "takes"
+    ],
+    "why": "전치사 뒤에 동사가 오면 동명사를 씁니다.",
+    "family": "en_233"
+  },
+  {
+    "id": "en_234",
+    "level": "2",
+    "cat": "문법",
+    "q": "He is tired of ___ pictures.\n빈칸에 알맞은 것은?",
+    "options": [
+      "taking",
+      "take",
+      "to take",
+      "takes"
+    ],
+    "why": "전치사 뒤에 동사가 오면 동명사를 씁니다.",
+    "family": "en_234"
+  },
+  {
+    "id": "en_235",
+    "level": "2",
+    "cat": "문법",
+    "q": "The soup is too hot ___ now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "to drink",
+      "drink",
+      "drinking",
+      "drinks"
+    ],
+    "why": "too + 형용사 + to부정사 구조입니다.",
+    "family": "en_235"
+  },
+  {
+    "id": "en_236",
+    "level": "2",
+    "cat": "문법",
+    "q": "The tea is too hot ___ now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "to drink",
+      "drink",
+      "drinking",
+      "drinks"
+    ],
+    "why": "too + 형용사 + to부정사 구조입니다.",
+    "family": "en_236"
+  },
+  {
+    "id": "en_237",
+    "level": "2",
+    "cat": "문법",
+    "q": "The coffee is too hot ___ now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "to drink",
+      "drink",
+      "drinking",
+      "drinks"
+    ],
+    "why": "too + 형용사 + to부정사 구조입니다.",
+    "family": "en_237"
+  },
+  {
+    "id": "en_238",
+    "level": "2",
+    "cat": "문법",
+    "q": "Neither of the two answers ___ correct.\n빈칸에 알맞은 것은?",
+    "options": [
+      "is",
+      "am",
+      "be",
+      "being"
+    ],
+    "why": "표준적인 단수 일치에 따라 neither에는 is를 쓸 수 있습니다.",
+    "family": "en_238"
+  },
+  {
+    "id": "en_239",
+    "level": "2",
+    "cat": "문법",
+    "q": "Neither of the two rooms ___ available.\n빈칸에 알맞은 것은?",
+    "options": [
+      "is",
+      "am",
+      "be",
+      "being"
+    ],
+    "why": "표준적인 단수 일치에 따라 neither에는 is를 쓸 수 있습니다.",
+    "family": "en_239"
+  },
+  {
+    "id": "en_240",
+    "level": "2",
+    "cat": "문법",
+    "q": "Neither of the two keys ___ missing.\n빈칸에 알맞은 것은?",
+    "options": [
+      "is",
+      "am",
+      "be",
+      "being"
+    ],
+    "why": "표준적인 단수 일치에 따라 neither에는 is를 쓸 수 있습니다.",
+    "family": "en_240"
+  },
+  {
+    "id": "en_241",
+    "level": "3",
+    "cat": "문법",
+    "q": "The woman ___ lives next door is a doctor.\n빈칸에 알맞은 것은?",
+    "options": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "why": "사람을 선행사로 하는 주격 관계대명사는 who입니다.",
+    "family": "en_241"
+  },
+  {
+    "id": "en_242",
+    "level": "3",
+    "cat": "문법",
+    "q": "The boy ___ won the race is my friend.\n빈칸에 알맞은 것은?",
+    "options": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "why": "사람을 선행사로 하는 주격 관계대명사는 who입니다.",
+    "family": "en_242"
+  },
+  {
+    "id": "en_243",
+    "level": "3",
+    "cat": "문법",
+    "q": "The man ___ teaches math is kind.\n빈칸에 알맞은 것은?",
+    "options": [
+      "who",
+      "which",
+      "where",
+      "when"
+    ],
+    "why": "사람을 선행사로 하는 주격 관계대명사는 who입니다.",
+    "family": "en_243"
+  },
+  {
+    "id": "en_244",
+    "level": "3",
+    "cat": "문법",
+    "q": "This is the place ___ we met.\n빈칸에 알맞은 것은?",
+    "options": [
+      "where",
+      "who",
+      "when",
+      "what"
+    ],
+    "why": "장소를 나타내는 관계부사는 where입니다.",
+    "family": "en_244"
+  },
+  {
+    "id": "en_245",
+    "level": "3",
+    "cat": "문법",
+    "q": "That is the park ___ we played.\n빈칸에 알맞은 것은?",
+    "options": [
+      "where",
+      "who",
+      "when",
+      "what"
+    ],
+    "why": "장소를 나타내는 관계부사는 where입니다.",
+    "family": "en_245"
+  },
+  {
+    "id": "en_246",
+    "level": "3",
+    "cat": "문법",
+    "q": "This is the room ___ we studied.\n빈칸에 알맞은 것은?",
+    "options": [
+      "where",
+      "who",
+      "when",
+      "what"
+    ],
+    "why": "장소를 나타내는 관계부사는 where입니다.",
+    "family": "en_246"
+  },
+  {
+    "id": "en_247",
+    "level": "3",
+    "cat": "문법",
+    "q": "I don’t know where she ___.\n빈칸에 알맞은 것은?",
+    "options": [
+      "lives",
+      "does live",
+      "does she live",
+      "living"
+    ],
+    "why": "간접의문문은 의문사 + 주어 + 동사 순서입니다.",
+    "family": "en_247"
+  },
+  {
+    "id": "en_248",
+    "level": "3",
+    "cat": "문법",
+    "q": "Tell me where he ___.\n빈칸에 알맞은 것은?",
+    "options": [
+      "lives",
+      "does live",
+      "does she live",
+      "living"
+    ],
+    "why": "간접의문문은 의문사 + 주어 + 동사 순서입니다.",
+    "family": "en_248"
+  },
+  {
+    "id": "en_249",
+    "level": "3",
+    "cat": "문법",
+    "q": "Do you know where Mina ___?\n빈칸에 알맞은 것은?",
+    "options": [
+      "lives",
+      "does live",
+      "does she live",
+      "living"
+    ],
+    "why": "간접의문문은 의문사 + 주어 + 동사 순서입니다.",
+    "family": "en_249"
+  },
+  {
+    "id": "en_250",
+    "level": "3",
+    "cat": "문법",
+    "q": "By the time I arrived, the train had ___.\n빈칸에 알맞은 것은?",
+    "options": [
+      "left",
+      "leave",
+      "leaves",
+      "leaving"
+    ],
+    "why": "과거완료는 had + 과거분사입니다.",
+    "family": "en_250"
+  },
+  {
+    "id": "en_251",
+    "level": "3",
+    "cat": "문법",
+    "q": "By the time she arrived, the bus had ___.\n빈칸에 알맞은 것은?",
+    "options": [
+      "left",
+      "leave",
+      "leaves",
+      "leaving"
+    ],
+    "why": "과거완료는 had + 과거분사입니다.",
+    "family": "en_251"
+  },
+  {
+    "id": "en_252",
+    "level": "3",
+    "cat": "문법",
+    "q": "By the time we arrived, the plane had ___.\n빈칸에 알맞은 것은?",
+    "options": [
+      "left",
+      "leave",
+      "leaves",
+      "leaving"
+    ],
+    "why": "과거완료는 had + 과거분사입니다.",
+    "family": "en_252"
+  },
+  {
+    "id": "en_253",
+    "level": "3",
+    "cat": "문법",
+    "q": "If I ___ you, I would apologize.\n빈칸에 알맞은 것은?",
+    "options": [
+      "were",
+      "am",
+      "will be",
+      "have been"
+    ],
+    "why": "현재 사실과 반대되는 가정법에서는 If I were you를 씁니다.",
+    "family": "en_253"
+  },
+  {
+    "id": "en_254",
+    "level": "3",
+    "cat": "문법",
+    "q": "If I ___ you, I would ask for help.\n빈칸에 알맞은 것은?",
+    "options": [
+      "were",
+      "am",
+      "will be",
+      "have been"
+    ],
+    "why": "현재 사실과 반대되는 가정법에서는 If I were you를 씁니다.",
+    "family": "en_254"
+  },
+  {
+    "id": "en_255",
+    "level": "3",
+    "cat": "문법",
+    "q": "If I ___ you, I would try again.\n빈칸에 알맞은 것은?",
+    "options": [
+      "were",
+      "am",
+      "will be",
+      "have been"
+    ],
+    "why": "현재 사실과 반대되는 가정법에서는 If I were you를 씁니다.",
+    "family": "en_255"
+  },
+  {
+    "id": "en_256",
+    "level": "3",
+    "cat": "문법",
+    "q": "The homework must be ___ by Friday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "completed",
+      "complete",
+      "completing",
+      "completes"
+    ],
+    "why": "조동사가 있는 수동태는 조동사 + be + 과거분사입니다.",
+    "family": "en_256"
+  },
+  {
+    "id": "en_257",
+    "level": "3",
+    "cat": "문법",
+    "q": "The report must be ___ by Monday.\n빈칸에 알맞은 것은?",
+    "options": [
+      "completed",
+      "complete",
+      "completing",
+      "completes"
+    ],
+    "why": "조동사가 있는 수동태는 조동사 + be + 과거분사입니다.",
+    "family": "en_257"
+  },
+  {
+    "id": "en_258",
+    "level": "3",
+    "cat": "문법",
+    "q": "The project must be ___ by noon.\n빈칸에 알맞은 것은?",
+    "options": [
+      "completed",
+      "complete",
+      "completing",
+      "completes"
+    ],
+    "why": "조동사가 있는 수동태는 조동사 + be + 과거분사입니다.",
+    "family": "en_258"
+  },
+  {
+    "id": "en_259",
+    "level": "3",
+    "cat": "문법",
+    "q": "She asked me ___ the door.\n빈칸에 알맞은 것은?",
+    "options": [
+      "to close",
+      "closing",
+      "closes",
+      "closed"
+    ],
+    "why": "ask/tell/want + 목적어 + to부정사 구조입니다.",
+    "family": "en_259"
+  },
+  {
+    "id": "en_260",
+    "level": "3",
+    "cat": "문법",
+    "q": "He told me ___ the door.\n빈칸에 알맞은 것은?",
+    "options": [
+      "to close",
+      "closing",
+      "closes",
+      "closed"
+    ],
+    "why": "ask/tell/want + 목적어 + to부정사 구조입니다.",
+    "family": "en_260"
+  },
+  {
+    "id": "en_261",
+    "level": "3",
+    "cat": "문법",
+    "q": "They wanted me ___ the door.\n빈칸에 알맞은 것은?",
+    "options": [
+      "to close",
+      "closing",
+      "closes",
+      "closed"
+    ],
+    "why": "ask/tell/want + 목적어 + to부정사 구조입니다.",
+    "family": "en_261"
+  },
+  {
+    "id": "en_262",
+    "level": "3",
+    "cat": "문법",
+    "q": "Not only Mina but also her friends ___ here now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "why": "not only A but also B에서는 B에 수를 일치시킵니다.",
+    "family": "en_262"
+  },
+  {
+    "id": "en_263",
+    "level": "3",
+    "cat": "문법",
+    "q": "Not only Tom but also his brothers ___ ready now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "why": "not only A but also B에서는 B에 수를 일치시킵니다.",
+    "family": "en_263"
+  },
+  {
+    "id": "en_264",
+    "level": "3",
+    "cat": "문법",
+    "q": "Not only Jina but also her parents ___ at home now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "are",
+      "is",
+      "am",
+      "be"
+    ],
+    "why": "not only A but also B에서는 B에 수를 일치시킵니다.",
+    "family": "en_264"
+  },
+  {
+    "id": "en_265",
+    "level": "3",
+    "cat": "문법",
+    "q": "The book ___ by Orwell is famous.\n빈칸에 알맞은 것은?",
+    "options": [
+      "written",
+      "writing",
+      "wrote",
+      "writes"
+    ],
+    "why": "명사를 수식하는 수동 의미의 과거분사 written이 알맞습니다.",
+    "family": "en_265"
+  },
+  {
+    "id": "en_266",
+    "level": "3",
+    "cat": "문법",
+    "q": "The letter ___ by Mina was long.\n빈칸에 알맞은 것은?",
+    "options": [
+      "written",
+      "writing",
+      "wrote",
+      "writes"
+    ],
+    "why": "명사를 수식하는 수동 의미의 과거분사 written이 알맞습니다.",
+    "family": "en_266"
+  },
+  {
+    "id": "en_267",
+    "level": "3",
+    "cat": "문법",
+    "q": "The poem ___ by the student won a prize.\n빈칸에 알맞은 것은?",
+    "options": [
+      "written",
+      "writing",
+      "wrote",
+      "writes"
+    ],
+    "why": "명사를 수식하는 수동 의미의 과거분사 written이 알맞습니다.",
+    "family": "en_267"
+  },
+  {
+    "id": "en_268",
+    "level": "3",
+    "cat": "문법",
+    "q": "I wish I ___ more time now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "had",
+      "has",
+      "will have",
+      "having"
+    ],
+    "why": "현재 사실과 다른 소망은 wish + 과거형으로 표현합니다.",
+    "family": "en_268"
+  },
+  {
+    "id": "en_269",
+    "level": "3",
+    "cat": "문법",
+    "q": "She wishes she ___ more money now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "had",
+      "has",
+      "will have",
+      "having"
+    ],
+    "why": "현재 사실과 다른 소망은 wish + 과거형으로 표현합니다.",
+    "family": "en_269"
+  },
+  {
+    "id": "en_270",
+    "level": "3",
+    "cat": "문법",
+    "q": "He wishes he ___ a bigger room now.\n빈칸에 알맞은 것은?",
+    "options": [
+      "had",
+      "has",
+      "will have",
+      "having"
+    ],
+    "why": "현재 사실과 다른 소망은 wish + 과거형으로 표현합니다.",
+    "family": "en_270"
+  },
+  {
+    "id": "en_271",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘get up’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "일어나다",
+      "찾다",
+      "입다",
+      "외출하다"
+    ],
+    "why": "get up는 ‘일어나다’라는 뜻으로 쓰입니다.",
+    "family": "en_271"
+  },
+  {
+    "id": "en_272",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘look for’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "찾다",
+      "켜다",
+      "벗다",
+      "앉다"
+    ],
+    "why": "look for는 ‘찾다’라는 뜻으로 쓰입니다.",
+    "family": "en_272"
+  },
+  {
+    "id": "en_273",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘turn on’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "켜다",
+      "끄다",
+      "돌아오다",
+      "일어서다"
+    ],
+    "why": "turn on는 ‘켜다’라는 뜻으로 쓰입니다.",
+    "family": "en_273"
+  },
+  {
+    "id": "en_274",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘turn off’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "끄다",
+      "입다",
+      "외출하다",
+      "바라보다"
+    ],
+    "why": "turn off는 ‘끄다’라는 뜻으로 쓰입니다.",
+    "family": "en_274"
+  },
+  {
+    "id": "en_275",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘put on’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "입다",
+      "벗다",
+      "앉다",
+      "귀 기울여 듣다"
+    ],
+    "why": "put on는 ‘입다’라는 뜻으로 쓰입니다.",
+    "family": "en_275"
+  },
+  {
+    "id": "en_276",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘take off’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "벗다",
+      "돌아오다",
+      "일어서다",
+      "기다리다"
+    ],
+    "why": "take off는 ‘벗다’라는 뜻으로 쓰입니다.",
+    "family": "en_276"
+  },
+  {
+    "id": "en_277",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘come back’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "돌아오다",
+      "외출하다",
+      "바라보다",
+      "~을 두려워하다"
+    ],
+    "why": "come back는 ‘돌아오다’라는 뜻으로 쓰입니다.",
+    "family": "en_277"
+  },
+  {
+    "id": "en_278",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘go out’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "외출하다",
+      "앉다",
+      "귀 기울여 듣다",
+      "~을 잘하다"
+    ],
+    "why": "go out는 ‘외출하다’라는 뜻으로 쓰입니다.",
+    "family": "en_278"
+  },
+  {
+    "id": "en_279",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘sit down’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "앉다",
+      "일어서다",
+      "기다리다",
+      "~에 늦다"
+    ],
+    "why": "sit down는 ‘앉다’라는 뜻으로 쓰입니다.",
+    "family": "en_279"
+  },
+  {
+    "id": "en_280",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘stand up’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "일어서다",
+      "바라보다",
+      "~을 두려워하다",
+      "즐겁게 지내다"
+    ],
+    "why": "stand up는 ‘일어서다’라는 뜻으로 쓰입니다.",
+    "family": "en_280"
+  },
+  {
+    "id": "en_281",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘look at’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "바라보다",
+      "귀 기울여 듣다",
+      "~을 잘하다",
+      "물론"
+    ],
+    "why": "look at는 ‘바라보다’라는 뜻으로 쓰입니다.",
+    "family": "en_281"
+  },
+  {
+    "id": "en_282",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘listen to’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "귀 기울여 듣다",
+      "기다리다",
+      "~에 늦다",
+      "지금 당장"
+    ],
+    "why": "listen to는 ‘귀 기울여 듣다’라는 뜻으로 쓰입니다.",
+    "family": "en_282"
+  },
+  {
+    "id": "en_283",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘wait for’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "기다리다",
+      "~을 두려워하다",
+      "즐겁게 지내다",
+      "처음에는"
+    ],
+    "why": "wait for는 ‘기다리다’라는 뜻으로 쓰입니다.",
+    "family": "en_283"
+  },
+  {
+    "id": "en_284",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘be afraid of’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 두려워하다",
+      "~을 잘하다",
+      "물론",
+      "일어나다"
+    ],
+    "why": "be afraid of는 ‘~을 두려워하다’라는 뜻으로 쓰입니다.",
+    "family": "en_284"
+  },
+  {
+    "id": "en_285",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘be good at’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 잘하다",
+      "~에 늦다",
+      "지금 당장",
+      "찾다"
+    ],
+    "why": "be good at는 ‘~을 잘하다’라는 뜻으로 쓰입니다.",
+    "family": "en_285"
+  },
+  {
+    "id": "en_286",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘be late for’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~에 늦다",
+      "즐겁게 지내다",
+      "처음에는",
+      "켜다"
+    ],
+    "why": "be late for는 ‘~에 늦다’라는 뜻으로 쓰입니다.",
+    "family": "en_286"
+  },
+  {
+    "id": "en_287",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘have fun’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "즐겁게 지내다",
+      "물론",
+      "일어나다",
+      "끄다"
+    ],
+    "why": "have fun는 ‘즐겁게 지내다’라는 뜻으로 쓰입니다.",
+    "family": "en_287"
+  },
+  {
+    "id": "en_288",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘of course’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "물론",
+      "지금 당장",
+      "찾다",
+      "입다"
+    ],
+    "why": "of course는 ‘물론’라는 뜻으로 쓰입니다.",
+    "family": "en_288"
+  },
+  {
+    "id": "en_289",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘right now’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "지금 당장",
+      "처음에는",
+      "켜다",
+      "벗다"
+    ],
+    "why": "right now는 ‘지금 당장’라는 뜻으로 쓰입니다.",
+    "family": "en_289"
+  },
+  {
+    "id": "en_290",
+    "level": "1",
+    "cat": "숙어",
+    "q": "‘at first’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "처음에는",
+      "일어나다",
+      "끄다",
+      "돌아오다"
+    ],
+    "why": "at first는 ‘처음에는’라는 뜻으로 쓰입니다.",
+    "family": "en_290"
+  },
+  {
+    "id": "en_291",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘give up’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "포기하다",
+      "돌보다",
+      "집어 들다",
+      "~을 자랑스러워하다"
+    ],
+    "why": "give up는 ‘포기하다’라는 뜻으로 쓰입니다.",
+    "family": "en_291"
+  },
+  {
+    "id": "en_292",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘look after’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "돌보다",
+      "알아내다",
+      "설치하다",
+      "~에 관심이 있다"
+    ],
+    "why": "look after는 ‘돌보다’라는 뜻으로 쓰입니다.",
+    "family": "en_292"
+  },
+  {
+    "id": "en_293",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘find out’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "알아내다",
+      "~을 다 써 버리다",
+      "참가하다",
+      "~을 기대하다"
+    ],
+    "why": "find out는 ‘알아내다’라는 뜻으로 쓰입니다.",
+    "family": "en_293"
+  },
+  {
+    "id": "en_294",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘run out of’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 다 써 버리다",
+      "집어 들다",
+      "~을 자랑스러워하다",
+      "사실은"
+    ],
+    "why": "run out of는 ‘~을 다 써 버리다’라는 뜻으로 쓰입니다.",
+    "family": "en_294"
+  },
+  {
+    "id": "en_295",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘pick up’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "집어 들다",
+      "설치하다",
+      "~에 관심이 있다",
+      "예를 들어"
+    ],
+    "why": "pick up는 ‘집어 들다’라는 뜻으로 쓰입니다.",
+    "family": "en_295"
+  },
+  {
+    "id": "en_296",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘set up’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "설치하다",
+      "참가하다",
+      "~을 기대하다",
+      "~하자마자"
+    ],
+    "why": "set up는 ‘설치하다’라는 뜻으로 쓰입니다.",
+    "family": "en_296"
+  },
+  {
+    "id": "en_297",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘take part in’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "참가하다",
+      "~을 자랑스러워하다",
+      "사실은",
+      "~ 대신에"
+    ],
+    "why": "take part in는 ‘참가하다’라는 뜻으로 쓰입니다.",
+    "family": "en_297"
+  },
+  {
+    "id": "en_298",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘be proud of’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 자랑스러워하다",
+      "~에 관심이 있다",
+      "예를 들어",
+      "~ 때문에"
+    ],
+    "why": "be proud of는 ‘~을 자랑스러워하다’라는 뜻으로 쓰입니다.",
+    "family": "en_298"
+  },
+  {
+    "id": "en_299",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘be interested in’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~에 관심이 있다",
+      "~을 기대하다",
+      "~하자마자",
+      "적어도"
+    ],
+    "why": "be interested in는 ‘~에 관심이 있다’라는 뜻으로 쓰입니다.",
+    "family": "en_299"
+  },
+  {
+    "id": "en_300",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘look forward to’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 기대하다",
+      "사실은",
+      "~ 대신에",
+      "제시간에"
+    ],
+    "why": "look forward to는 ‘~을 기대하다’라는 뜻으로 쓰입니다.",
+    "family": "en_300"
+  },
+  {
+    "id": "en_301",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘in fact’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "사실은",
+      "예를 들어",
+      "~ 때문에",
+      "우연히"
+    ],
+    "why": "in fact는 ‘사실은’라는 뜻으로 쓰입니다.",
+    "family": "en_301"
+  },
+  {
+    "id": "en_302",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘for example’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "예를 들어",
+      "~하자마자",
+      "적어도",
+      "서둘러"
+    ],
+    "why": "for example는 ‘예를 들어’라는 뜻으로 쓰입니다.",
+    "family": "en_302"
+  },
+  {
+    "id": "en_303",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘as soon as’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~하자마자",
+      "~ 대신에",
+      "제시간에",
+      "아주 쉬운 일"
+    ],
+    "why": "as soon as는 ‘~하자마자’라는 뜻으로 쓰입니다.",
+    "family": "en_303"
+  },
+  {
+    "id": "en_304",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘instead of’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~ 대신에",
+      "~ 때문에",
+      "우연히",
+      "포기하다"
+    ],
+    "why": "instead of는 ‘~ 대신에’라는 뜻으로 쓰입니다.",
+    "family": "en_304"
+  },
+  {
+    "id": "en_305",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘because of’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~ 때문에",
+      "적어도",
+      "서둘러",
+      "돌보다"
+    ],
+    "why": "because of는 ‘~ 때문에’라는 뜻으로 쓰입니다.",
+    "family": "en_305"
+  },
+  {
+    "id": "en_306",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘at least’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "적어도",
+      "제시간에",
+      "아주 쉬운 일",
+      "알아내다"
+    ],
+    "why": "at least는 ‘적어도’라는 뜻으로 쓰입니다.",
+    "family": "en_306"
+  },
+  {
+    "id": "en_307",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘on time’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "제시간에",
+      "우연히",
+      "포기하다",
+      "~을 다 써 버리다"
+    ],
+    "why": "on time는 ‘제시간에’라는 뜻으로 쓰입니다.",
+    "family": "en_307"
+  },
+  {
+    "id": "en_308",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘by chance’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "우연히",
+      "서둘러",
+      "돌보다",
+      "집어 들다"
+    ],
+    "why": "by chance는 ‘우연히’라는 뜻으로 쓰입니다.",
+    "family": "en_308"
+  },
+  {
+    "id": "en_309",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘in a hurry’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "서둘러",
+      "아주 쉬운 일",
+      "알아내다",
+      "설치하다"
+    ],
+    "why": "in a hurry는 ‘서둘러’라는 뜻으로 쓰입니다.",
+    "family": "en_309"
+  },
+  {
+    "id": "en_310",
+    "level": "2",
+    "cat": "숙어",
+    "q": "‘a piece of cake’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "아주 쉬운 일",
+      "포기하다",
+      "~을 다 써 버리다",
+      "참가하다"
+    ],
+    "why": "a piece of cake는 ‘아주 쉬운 일’라는 뜻으로 쓰입니다.",
+    "family": "en_310"
+  },
+  {
+    "id": "en_311",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘come up with’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 생각해 내다",
+      "미루다",
+      "이해하거나 알아내다",
+      "~을 업신여기다"
+    ],
+    "why": "come up with는 ‘~을 생각해 내다’라는 뜻으로 쓰입니다.",
+    "family": "en_311"
+  },
+  {
+    "id": "en_312",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘put off’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "미루다",
+      "수행하다",
+      "~을 보충하다",
+      "~와 잘 지내다"
+    ],
+    "why": "put off는 ‘미루다’라는 뜻으로 쓰입니다.",
+    "family": "en_312"
+  },
+  {
+    "id": "en_313",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘carry out’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "수행하다",
+      "~을 처리하다",
+      "~을 따라가다",
+      "~하기로 되어 있다"
+    ],
+    "why": "carry out는 ‘수행하다’라는 뜻으로 쓰입니다.",
+    "family": "en_313"
+  },
+  {
+    "id": "en_314",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘deal with’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 처리하다",
+      "이해하거나 알아내다",
+      "~을 업신여기다",
+      "그 결과"
+    ],
+    "why": "deal with는 ‘~을 처리하다’라는 뜻으로 쓰입니다.",
+    "family": "en_314"
+  },
+  {
+    "id": "en_315",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘figure out’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "이해하거나 알아내다",
+      "~을 보충하다",
+      "~와 잘 지내다",
+      "대조적으로"
+    ],
+    "why": "figure out는 ‘이해하거나 알아내다’라는 뜻으로 쓰입니다.",
+    "family": "en_315"
+  },
+  {
+    "id": "en_316",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘make up for’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 보충하다",
+      "~을 따라가다",
+      "~하기로 되어 있다",
+      "~의 관점에서"
+    ],
+    "why": "make up for는 ‘~을 보충하다’라는 뜻으로 쓰입니다.",
+    "family": "en_316"
+  },
+  {
+    "id": "en_317",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘keep up with’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 따라가다",
+      "~을 업신여기다",
+      "그 결과",
+      "~에 관계없이"
+    ],
+    "why": "keep up with는 ‘~을 따라가다’라는 뜻으로 쓰입니다.",
+    "family": "en_317"
+  },
+  {
+    "id": "en_318",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘look down on’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 업신여기다",
+      "~와 잘 지내다",
+      "대조적으로",
+      "~을 대표하여"
+    ],
+    "why": "look down on는 ‘~을 업신여기다’라는 뜻으로 쓰입니다.",
+    "family": "en_318"
+  },
+  {
+    "id": "en_319",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘get along with’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~와 잘 지내다",
+      "~하기로 되어 있다",
+      "~의 관점에서",
+      "미리"
+    ],
+    "why": "get along with는 ‘~와 잘 지내다’라는 뜻으로 쓰입니다.",
+    "family": "en_319"
+  },
+  {
+    "id": "en_320",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘be supposed to’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~하기로 되어 있다",
+      "그 결과",
+      "~에 관계없이",
+      "지금까지"
+    ],
+    "why": "be supposed to는 ‘~하기로 되어 있다’라는 뜻으로 쓰입니다.",
+    "family": "en_320"
+  },
+  {
+    "id": "en_321",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘as a result’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "그 결과",
+      "대조적으로",
+      "~을 대표하여",
+      "결코 ~아니다"
+    ],
+    "why": "as a result는 ‘그 결과’라는 뜻으로 쓰입니다.",
+    "family": "en_321"
+  },
+  {
+    "id": "en_322",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘in contrast’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "대조적으로",
+      "~의 관점에서",
+      "미리",
+      "어색한 분위기를 풀다"
+    ],
+    "why": "in contrast는 ‘대조적으로’라는 뜻으로 쓰입니다.",
+    "family": "en_322"
+  },
+  {
+    "id": "en_323",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘in terms of’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~의 관점에서",
+      "~에 관계없이",
+      "지금까지",
+      "정곡을 찌르다"
+    ],
+    "why": "in terms of는 ‘~의 관점에서’라는 뜻으로 쓰입니다.",
+    "family": "en_323"
+  },
+  {
+    "id": "en_324",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘regardless of’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~에 관계없이",
+      "~을 대표하여",
+      "결코 ~아니다",
+      "~을 생각해 내다"
+    ],
+    "why": "regardless of는 ‘~에 관계없이’라는 뜻으로 쓰입니다.",
+    "family": "en_324"
+  },
+  {
+    "id": "en_325",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘on behalf of’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "~을 대표하여",
+      "미리",
+      "어색한 분위기를 풀다",
+      "미루다"
+    ],
+    "why": "on behalf of는 ‘~을 대표하여’라는 뜻으로 쓰입니다.",
+    "family": "en_325"
+  },
+  {
+    "id": "en_326",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘in advance’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "미리",
+      "지금까지",
+      "정곡을 찌르다",
+      "수행하다"
+    ],
+    "why": "in advance는 ‘미리’라는 뜻으로 쓰입니다.",
+    "family": "en_326"
+  },
+  {
+    "id": "en_327",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘so far’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "지금까지",
+      "결코 ~아니다",
+      "~을 생각해 내다",
+      "~을 처리하다"
+    ],
+    "why": "so far는 ‘지금까지’라는 뜻으로 쓰입니다.",
+    "family": "en_327"
+  },
+  {
+    "id": "en_328",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘by no means’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "결코 ~아니다",
+      "어색한 분위기를 풀다",
+      "미루다",
+      "이해하거나 알아내다"
+    ],
+    "why": "by no means는 ‘결코 ~아니다’라는 뜻으로 쓰입니다.",
+    "family": "en_328"
+  },
+  {
+    "id": "en_329",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘break the ice’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "어색한 분위기를 풀다",
+      "정곡을 찌르다",
+      "수행하다",
+      "~을 보충하다"
+    ],
+    "why": "break the ice는 ‘어색한 분위기를 풀다’라는 뜻으로 쓰입니다.",
+    "family": "en_329"
+  },
+  {
+    "id": "en_330",
+    "level": "3",
+    "cat": "숙어",
+    "q": "‘hit the nail on the head’의 일반적인 뜻으로 알맞은 것은?",
+    "options": [
+      "정곡을 찌르다",
+      "~을 생각해 내다",
+      "~을 처리하다",
+      "~을 따라가다"
+    ],
+    "why": "hit the nail on the head는 ‘정곡을 찌르다’라는 뜻으로 쓰입니다.",
+    "family": "en_330"
+  },
+  {
+    "id": "en_331",
+    "level": "1",
+    "cat": "대화",
+    "q": "At the library, Mina wants to borrow a book.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "May I borrow this book?",
+      "Where is the bus stop?",
+      "Can I buy a ticket?",
+      "What time is dinner?"
+    ],
+    "why": "상황에 맞는 표현은 “May I borrow this book?”입니다.",
+    "family": "en_331"
+  },
+  {
+    "id": "en_332",
+    "level": "1",
+    "cat": "독해",
+    "q": "At the library, Mina wants to borrow a book.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "library",
+      "station",
+      "market",
+      "park"
+    ],
+    "why": "글의 중심 내용은 library입니다.",
+    "family": "en_332"
+  },
+  {
+    "id": "en_333",
+    "level": "1",
+    "cat": "대화",
+    "q": "Tom missed the bus and needs a ride to school.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Can you give me a ride?",
+      "May I borrow your book?",
+      "Would you like tea?",
+      "What is your hobby?"
+    ],
+    "why": "상황에 맞는 표현은 “Can you give me a ride?”입니다.",
+    "family": "en_333"
+  },
+  {
+    "id": "en_334",
+    "level": "1",
+    "cat": "독해",
+    "q": "Tom missed the bus and needs a ride to school.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "school",
+      "hospital",
+      "library",
+      "airport"
+    ],
+    "why": "글의 중심 내용은 school입니다.",
+    "family": "en_334"
+  },
+  {
+    "id": "en_335",
+    "level": "1",
+    "cat": "대화",
+    "q": "Jina has a headache and wants to rest.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "May I take a short rest?",
+      "Can I open my gift?",
+      "Shall we play soccer?",
+      "Where is my bag?"
+    ],
+    "why": "상황에 맞는 표현은 “May I take a short rest?”입니다.",
+    "family": "en_335"
+  },
+  {
+    "id": "en_336",
+    "level": "1",
+    "cat": "독해",
+    "q": "Jina has a headache and wants to rest.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "rest",
+      "run",
+      "shop",
+      "cook"
+    ],
+    "why": "글의 중심 내용은 rest입니다.",
+    "family": "en_336"
+  },
+  {
+    "id": "en_337",
+    "level": "1",
+    "cat": "대화",
+    "q": "Ben wants to know the price of a hat at a store.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "How much is this hat?",
+      "How old are you?",
+      "How far is school?",
+      "How long is the movie?"
+    ],
+    "why": "상황에 맞는 표현은 “How much is this hat?”입니다.",
+    "family": "en_337"
+  },
+  {
+    "id": "en_338",
+    "level": "1",
+    "cat": "독해",
+    "q": "Ben wants to know the price of a hat at a store.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "hat",
+      "shoes",
+      "book",
+      "watch"
+    ],
+    "why": "글의 중심 내용은 hat입니다.",
+    "family": "en_338"
+  },
+  {
+    "id": "en_339",
+    "level": "1",
+    "cat": "대화",
+    "q": "Sora is lost and wants to find the station.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could you tell me the way to the station?",
+      "Can you fix my bike?",
+      "What is your favorite food?",
+      "May I sit here?"
+    ],
+    "why": "상황에 맞는 표현은 “Could you tell me the way to the station?”입니다.",
+    "family": "en_339"
+  },
+  {
+    "id": "en_340",
+    "level": "1",
+    "cat": "독해",
+    "q": "Sora is lost and wants to find the station.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "station",
+      "museum",
+      "school",
+      "bank"
+    ],
+    "why": "글의 중심 내용은 station입니다.",
+    "family": "en_340"
+  },
+  {
+    "id": "en_341",
+    "level": "1",
+    "cat": "대화",
+    "q": "Amy forgot her pencil and needs one.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "May I borrow a pencil?",
+      "Could you close the door?",
+      "Can I have some water?",
+      "Shall we go home?"
+    ],
+    "why": "상황에 맞는 표현은 “May I borrow a pencil?”입니다.",
+    "family": "en_341"
+  },
+  {
+    "id": "en_342",
+    "level": "1",
+    "cat": "독해",
+    "q": "Amy forgot her pencil and needs one.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "pencil",
+      "ruler",
+      "eraser",
+      "notebook"
+    ],
+    "why": "글의 중심 내용은 pencil입니다.",
+    "family": "en_342"
+  },
+  {
+    "id": "en_343",
+    "level": "1",
+    "cat": "대화",
+    "q": "David wants water after exercise.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could I have some water?",
+      "May I use your phone?",
+      "Can I have a sandwich?",
+      "Where is the library?"
+    ],
+    "why": "상황에 맞는 표현은 “Could I have some water?”입니다.",
+    "family": "en_343"
+  },
+  {
+    "id": "en_344",
+    "level": "1",
+    "cat": "독해",
+    "q": "David wants water after exercise.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "water",
+      "milk",
+      "juice",
+      "tea"
+    ],
+    "why": "글의 중심 내용은 water입니다.",
+    "family": "en_344"
+  },
+  {
+    "id": "en_345",
+    "level": "1",
+    "cat": "대화",
+    "q": "Yuna is cold and wants the window closed.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could you close the window?",
+      "Can you turn on the fan?",
+      "May I open the door?",
+      "Shall we go outside?"
+    ],
+    "why": "상황에 맞는 표현은 “Could you close the window?”입니다.",
+    "family": "en_345"
+  },
+  {
+    "id": "en_346",
+    "level": "1",
+    "cat": "독해",
+    "q": "Yuna is cold and wants the window closed.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "window",
+      "book",
+      "bag",
+      "drawer"
+    ],
+    "why": "글의 중심 내용은 window입니다.",
+    "family": "en_346"
+  },
+  {
+    "id": "en_347",
+    "level": "1",
+    "cat": "대화",
+    "q": "Leo wants to invite his friend to a party.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Would you like to come to my party?",
+      "Do you need a doctor?",
+      "How much is your ticket?",
+      "Where did you buy it?"
+    ],
+    "why": "상황에 맞는 표현은 “Would you like to come to my party?”입니다.",
+    "family": "en_347"
+  },
+  {
+    "id": "en_348",
+    "level": "1",
+    "cat": "독해",
+    "q": "Leo wants to invite his friend to a party.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "party",
+      "lesson",
+      "meeting",
+      "trip"
+    ],
+    "why": "글의 중심 내용은 party입니다.",
+    "family": "en_348"
+  },
+  {
+    "id": "en_349",
+    "level": "1",
+    "cat": "대화",
+    "q": "Hana does not understand a word and asks its meaning.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "What does this word mean?",
+      "How many words are there?",
+      "When is the test?",
+      "Who wrote the book?"
+    ],
+    "why": "상황에 맞는 표현은 “What does this word mean?”입니다.",
+    "family": "en_349"
+  },
+  {
+    "id": "en_350",
+    "level": "1",
+    "cat": "독해",
+    "q": "Hana does not understand a word and asks its meaning.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "meaning",
+      "price",
+      "time",
+      "author"
+    ],
+    "why": "글의 중심 내용은 meaning입니다.",
+    "family": "en_350"
+  },
+  {
+    "id": "en_351",
+    "level": "1",
+    "cat": "대화",
+    "q": "Eric wants to order soup at a restaurant.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I'd like some soup, please.",
+      "I need a train ticket.",
+      "Can I borrow a pen?",
+      "Where is my classroom?"
+    ],
+    "why": "상황에 맞는 표현은 “I'd like some soup, please.”입니다.",
+    "family": "en_351"
+  },
+  {
+    "id": "en_352",
+    "level": "1",
+    "cat": "독해",
+    "q": "Eric wants to order soup at a restaurant.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "soup",
+      "salad",
+      "rice",
+      "bread"
+    ],
+    "why": "글의 중심 내용은 soup입니다.",
+    "family": "en_352"
+  },
+  {
+    "id": "en_353",
+    "level": "1",
+    "cat": "대화",
+    "q": "Mina lost her keys and asks a friend for help.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Can you help me find my keys?",
+      "Can you open your book?",
+      "Would you like some cake?",
+      "Do you play tennis?"
+    ],
+    "why": "상황에 맞는 표현은 “Can you help me find my keys?”입니다.",
+    "family": "en_353"
+  },
+  {
+    "id": "en_354",
+    "level": "1",
+    "cat": "독해",
+    "q": "Mina lost her keys and asks a friend for help.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "keys",
+      "phone",
+      "wallet",
+      "glasses"
+    ],
+    "why": "글의 중심 내용은 keys입니다.",
+    "family": "en_354"
+  },
+  {
+    "id": "en_355",
+    "level": "1",
+    "cat": "대화",
+    "q": "Paul wants to know when the movie starts.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "What time does the movie start?",
+      "Where is your home?",
+      "How much is the bag?",
+      "What is your name?"
+    ],
+    "why": "상황에 맞는 표현은 “What time does the movie start?”입니다.",
+    "family": "en_355"
+  },
+  {
+    "id": "en_356",
+    "level": "1",
+    "cat": "독해",
+    "q": "Paul wants to know when the movie starts.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "start time",
+      "ticket price",
+      "actor",
+      "location"
+    ],
+    "why": "글의 중심 내용은 start time입니다.",
+    "family": "en_356"
+  },
+  {
+    "id": "en_357",
+    "level": "1",
+    "cat": "대화",
+    "q": "Jisu is at a post office to send a letter.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I'd like to send this letter.",
+      "I'd like to buy a shirt.",
+      "Can I borrow a book?",
+      "May I order lunch?"
+    ],
+    "why": "상황에 맞는 표현은 “I'd like to send this letter.”입니다.",
+    "family": "en_357"
+  },
+  {
+    "id": "en_358",
+    "level": "1",
+    "cat": "독해",
+    "q": "Jisu is at a post office to send a letter.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "letter",
+      "parcel",
+      "card",
+      "newspaper"
+    ],
+    "why": "글의 중심 내용은 letter입니다.",
+    "family": "en_358"
+  },
+  {
+    "id": "en_359",
+    "level": "1",
+    "cat": "대화",
+    "q": "Nina wants to try on a jacket before buying it.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "May I try on this jacket?",
+      "Could you wash my jacket?",
+      "Can I return this book?",
+      "Where is the train?"
+    ],
+    "why": "상황에 맞는 표현은 “May I try on this jacket?”입니다.",
+    "family": "en_359"
+  },
+  {
+    "id": "en_360",
+    "level": "1",
+    "cat": "독해",
+    "q": "Nina wants to try on a jacket before buying it.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "jacket",
+      "hat",
+      "shirt",
+      "skirt"
+    ],
+    "why": "글의 중심 내용은 jacket입니다.",
+    "family": "en_360"
+  },
+  {
+    "id": "en_361",
+    "level": "1",
+    "cat": "대화",
+    "q": "Dan is meeting someone for the first time.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Nice to meet you.",
+      "See you tomorrow.",
+      "Happy birthday.",
+      "Get well soon."
+    ],
+    "why": "상황에 맞는 표현은 “Nice to meet you.”입니다.",
+    "family": "en_361"
+  },
+  {
+    "id": "en_362",
+    "level": "1",
+    "cat": "독해",
+    "q": "Dan is meeting someone for the first time.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "first meeting",
+      "birthday",
+      "farewell",
+      "illness"
+    ],
+    "why": "글의 중심 내용은 first meeting입니다.",
+    "family": "en_362"
+  },
+  {
+    "id": "en_363",
+    "level": "1",
+    "cat": "대화",
+    "q": "Ara has just received a gift from her friend.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Thank you for the gift.",
+      "I'm sorry I'm late.",
+      "Please give me directions.",
+      "Good luck on your test."
+    ],
+    "why": "상황에 맞는 표현은 “Thank you for the gift.”입니다.",
+    "family": "en_363"
+  },
+  {
+    "id": "en_364",
+    "level": "1",
+    "cat": "독해",
+    "q": "Ara has just received a gift from her friend.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "gift",
+      "letter",
+      "ticket",
+      "book"
+    ],
+    "why": "글의 중심 내용은 gift입니다.",
+    "family": "en_364"
+  },
+  {
+    "id": "en_365",
+    "level": "1",
+    "cat": "대화",
+    "q": "Jun accidentally broke his friend's cup.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I'm sorry I broke your cup.",
+      "Thank you for the cup.",
+      "May I have some juice?",
+      "Happy New Year."
+    ],
+    "why": "상황에 맞는 표현은 “I'm sorry I broke your cup.”입니다.",
+    "family": "en_365"
+  },
+  {
+    "id": "en_366",
+    "level": "1",
+    "cat": "독해",
+    "q": "Jun accidentally broke his friend's cup.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "cup",
+      "plate",
+      "bowl",
+      "bottle"
+    ],
+    "why": "글의 중심 내용은 cup입니다.",
+    "family": "en_366"
+  },
+  {
+    "id": "en_367",
+    "level": "1",
+    "cat": "대화",
+    "q": "Lucy wants to ask the date of a school event.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "When is the school event?",
+      "Who is your teacher?",
+      "Where is the school?",
+      "What is your hobby?"
+    ],
+    "why": "상황에 맞는 표현은 “When is the school event?”입니다.",
+    "family": "en_367"
+  },
+  {
+    "id": "en_368",
+    "level": "1",
+    "cat": "독해",
+    "q": "Lucy wants to ask the date of a school event.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "date",
+      "place",
+      "teacher",
+      "hobby"
+    ],
+    "why": "글의 중심 내용은 date입니다.",
+    "family": "en_368"
+  },
+  {
+    "id": "en_369",
+    "level": "1",
+    "cat": "대화",
+    "q": "Mike is hungry and wants a sandwich.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I'd like a sandwich, please.",
+      "I'd like a glass of water.",
+      "May I borrow a pencil?",
+      "Could you open the window?"
+    ],
+    "why": "상황에 맞는 표현은 “I'd like a sandwich, please.”입니다.",
+    "family": "en_369"
+  },
+  {
+    "id": "en_370",
+    "level": "1",
+    "cat": "독해",
+    "q": "Mike is hungry and wants a sandwich.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "sandwich",
+      "soup",
+      "pizza",
+      "cake"
+    ],
+    "why": "글의 중심 내용은 sandwich입니다.",
+    "family": "en_370"
+  },
+  {
+    "id": "en_371",
+    "level": "2",
+    "cat": "대화",
+    "q": "Mina has a test tomorrow, but her friend invites her to a movie.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I'd love to, but I have to study.",
+      "Let's watch it right now.",
+      "I already finished the movie.",
+      "I don't know where the cinema is."
+    ],
+    "why": "상황에 맞는 표현은 “I'd love to, but I have to study.”입니다.",
+    "family": "en_371"
+  },
+  {
+    "id": "en_372",
+    "level": "2",
+    "cat": "독해",
+    "q": "Mina has a test tomorrow, but her friend invites her to a movie.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "study",
+      "watch a movie",
+      "go shopping",
+      "visit a museum"
+    ],
+    "why": "글의 중심 내용은 study입니다.",
+    "family": "en_372"
+  },
+  {
+    "id": "en_373",
+    "level": "2",
+    "cat": "대화",
+    "q": "Tom finds a wallet on the bus and wants to return it.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "We should give it to the driver.",
+      "Let's keep the money.",
+      "Let's buy a new wallet.",
+      "We should throw it away."
+    ],
+    "why": "상황에 맞는 표현은 “We should give it to the driver.”입니다.",
+    "family": "en_373"
+  },
+  {
+    "id": "en_374",
+    "level": "2",
+    "cat": "독해",
+    "q": "Tom finds a wallet on the bus and wants to return it.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "wallet",
+      "phone",
+      "bag",
+      "ticket"
+    ],
+    "why": "글의 중심 내용은 wallet입니다.",
+    "family": "en_374"
+  },
+  {
+    "id": "en_375",
+    "level": "2",
+    "cat": "대화",
+    "q": "Jina wants to improve her English speaking.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Why don't you practice speaking every day?",
+      "You should stop listening to English.",
+      "Try buying a new desk.",
+      "Avoid talking to anyone."
+    ],
+    "why": "상황에 맞는 표현은 “Why don't you practice speaking every day?”입니다.",
+    "family": "en_375"
+  },
+  {
+    "id": "en_376",
+    "level": "2",
+    "cat": "독해",
+    "q": "Jina wants to improve her English speaking.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "speaking",
+      "writing",
+      "drawing",
+      "running"
+    ],
+    "why": "글의 중심 내용은 speaking입니다.",
+    "family": "en_376"
+  },
+  {
+    "id": "en_377",
+    "level": "2",
+    "cat": "대화",
+    "q": "Ben's computer does not work, and he wants help.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could you help me fix my computer?",
+      "Would you like to buy a computer?",
+      "Can I use your bicycle?",
+      "Shall we watch a film?"
+    ],
+    "why": "상황에 맞는 표현은 “Could you help me fix my computer?”입니다.",
+    "family": "en_377"
+  },
+  {
+    "id": "en_378",
+    "level": "2",
+    "cat": "독해",
+    "q": "Ben's computer does not work, and he wants help.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "computer",
+      "bicycle",
+      "phone",
+      "camera"
+    ],
+    "why": "글의 중심 내용은 computer입니다.",
+    "family": "en_378"
+  },
+  {
+    "id": "en_379",
+    "level": "2",
+    "cat": "대화",
+    "q": "Sora cannot attend a meeting because she is sick.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I'm afraid I can't attend the meeting.",
+      "I'll arrive much earlier.",
+      "I have already chaired the meeting.",
+      "Let's move it outside."
+    ],
+    "why": "상황에 맞는 표현은 “I'm afraid I can't attend the meeting.”입니다.",
+    "family": "en_379"
+  },
+  {
+    "id": "en_380",
+    "level": "2",
+    "cat": "독해",
+    "q": "Sora cannot attend a meeting because she is sick.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "illness",
+      "traffic",
+      "weather",
+      "homework"
+    ],
+    "why": "글의 중심 내용은 illness입니다.",
+    "family": "en_380"
+  },
+  {
+    "id": "en_381",
+    "level": "2",
+    "cat": "대화",
+    "q": "Amy wants to save energy at school.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "We should turn off lights when we leave.",
+      "Let's leave all lights on.",
+      "We should open every refrigerator.",
+      "Let's buy more lamps."
+    ],
+    "why": "상황에 맞는 표현은 “We should turn off lights when we leave.”입니다.",
+    "family": "en_381"
+  },
+  {
+    "id": "en_382",
+    "level": "2",
+    "cat": "독해",
+    "q": "Amy wants to save energy at school.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "energy",
+      "water",
+      "paper",
+      "food"
+    ],
+    "why": "글의 중심 내용은 energy입니다.",
+    "family": "en_382"
+  },
+  {
+    "id": "en_383",
+    "level": "2",
+    "cat": "대화",
+    "q": "David has two plans for Saturday and wants to know which his friend prefers.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Which plan do you prefer?",
+      "Why were you absent?",
+      "How much did you pay?",
+      "When did you arrive?"
+    ],
+    "why": "상황에 맞는 표현은 “Which plan do you prefer?”입니다.",
+    "family": "en_383"
+  },
+  {
+    "id": "en_384",
+    "level": "2",
+    "cat": "독해",
+    "q": "David has two plans for Saturday and wants to know which his friend prefers.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "preference",
+      "price",
+      "location",
+      "age"
+    ],
+    "why": "글의 중심 내용은 preference입니다.",
+    "family": "en_384"
+  },
+  {
+    "id": "en_385",
+    "level": "2",
+    "cat": "대화",
+    "q": "Yuna is worried about her presentation.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "You can practice with me before class.",
+      "You should skip school.",
+      "Let's forget the topic.",
+      "You have already won the contest."
+    ],
+    "why": "상황에 맞는 표현은 “You can practice with me before class.”입니다.",
+    "family": "en_385"
+  },
+  {
+    "id": "en_386",
+    "level": "2",
+    "cat": "독해",
+    "q": "Yuna is worried about her presentation.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "presentation",
+      "exam",
+      "race",
+      "concert"
+    ],
+    "why": "글의 중심 내용은 presentation입니다.",
+    "family": "en_386"
+  },
+  {
+    "id": "en_387",
+    "level": "2",
+    "cat": "대화",
+    "q": "Leo wants permission to use a photograph in a school project.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "May I use your photograph for my project?",
+      "Can you delete the project?",
+      "Do you have a camera for sale?",
+      "Would you like to take a trip?"
+    ],
+    "why": "상황에 맞는 표현은 “May I use your photograph for my project?”입니다.",
+    "family": "en_387"
+  },
+  {
+    "id": "en_388",
+    "level": "2",
+    "cat": "독해",
+    "q": "Leo wants permission to use a photograph in a school project.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "photograph",
+      "video",
+      "song",
+      "map"
+    ],
+    "why": "글의 중심 내용은 photograph입니다.",
+    "family": "en_388"
+  },
+  {
+    "id": "en_389",
+    "level": "2",
+    "cat": "대화",
+    "q": "Hana thinks the room is too noisy to study.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could you please keep your voice down?",
+      "Could you speak louder?",
+      "Let's turn up the music.",
+      "Would you like to open another window?"
+    ],
+    "why": "상황에 맞는 표현은 “Could you please keep your voice down?”입니다.",
+    "family": "en_389"
+  },
+  {
+    "id": "en_390",
+    "level": "2",
+    "cat": "독해",
+    "q": "Hana thinks the room is too noisy to study.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "noise",
+      "heat",
+      "light",
+      "smell"
+    ],
+    "why": "글의 중심 내용은 noise입니다.",
+    "family": "en_390"
+  },
+  {
+    "id": "en_391",
+    "level": "2",
+    "cat": "대화",
+    "q": "Eric received the wrong meal at a restaurant.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Excuse me, this isn't what I ordered.",
+      "Thanks, this is exactly right.",
+      "Could I have the bill already?",
+      "What time does the restaurant close?"
+    ],
+    "why": "상황에 맞는 표현은 “Excuse me, this isn't what I ordered.”입니다.",
+    "family": "en_391"
+  },
+  {
+    "id": "en_392",
+    "level": "2",
+    "cat": "독해",
+    "q": "Eric received the wrong meal at a restaurant.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "wrong meal",
+      "late bus",
+      "broken chair",
+      "lost wallet"
+    ],
+    "why": "글의 중심 내용은 wrong meal입니다.",
+    "family": "en_392"
+  },
+  {
+    "id": "en_393",
+    "level": "2",
+    "cat": "대화",
+    "q": "Mina wants to recycle old newspapers.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Where can I put these newspapers for recycling?",
+      "Can I borrow a newspaper?",
+      "How much is a new newspaper?",
+      "Who wrote this article?"
+    ],
+    "why": "상황에 맞는 표현은 “Where can I put these newspapers for recycling?”입니다.",
+    "family": "en_393"
+  },
+  {
+    "id": "en_394",
+    "level": "2",
+    "cat": "독해",
+    "q": "Mina wants to recycle old newspapers.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "newspapers",
+      "bottles",
+      "clothes",
+      "cans"
+    ],
+    "why": "글의 중심 내용은 newspapers입니다.",
+    "family": "en_394"
+  },
+  {
+    "id": "en_395",
+    "level": "2",
+    "cat": "대화",
+    "q": "Paul needs to change a reservation to Friday.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could I change my reservation to Friday?",
+      "Could I cancel all reservations?",
+      "Can I pay for Tuesday?",
+      "May I book another hotel?"
+    ],
+    "why": "상황에 맞는 표현은 “Could I change my reservation to Friday?”입니다.",
+    "family": "en_395"
+  },
+  {
+    "id": "en_396",
+    "level": "2",
+    "cat": "독해",
+    "q": "Paul needs to change a reservation to Friday.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "Friday",
+      "Monday",
+      "Tuesday",
+      "Sunday"
+    ],
+    "why": "글의 중심 내용은 Friday입니다.",
+    "family": "en_396"
+  },
+  {
+    "id": "en_397",
+    "level": "2",
+    "cat": "대화",
+    "q": "Jisu disagrees politely with a classmate's idea.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I see your point, but I have a different view.",
+      "You're completely foolish.",
+      "I agree with every word.",
+      "I didn't hear anything."
+    ],
+    "why": "상황에 맞는 표현은 “I see your point, but I have a different view.”입니다.",
+    "family": "en_397"
+  },
+  {
+    "id": "en_398",
+    "level": "2",
+    "cat": "독해",
+    "q": "Jisu disagrees politely with a classmate's idea.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "disagreement",
+      "agreement",
+      "apology",
+      "invitation"
+    ],
+    "why": "글의 중심 내용은 disagreement입니다.",
+    "family": "en_398"
+  },
+  {
+    "id": "en_399",
+    "level": "2",
+    "cat": "대화",
+    "q": "Nina wants a refund for a damaged product.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could I get a refund for this damaged item?",
+      "Could I buy another item at full price?",
+      "May I borrow the product?",
+      "Can I wrap this gift?"
+    ],
+    "why": "상황에 맞는 표현은 “Could I get a refund for this damaged item?”입니다.",
+    "family": "en_399"
+  },
+  {
+    "id": "en_400",
+    "level": "2",
+    "cat": "독해",
+    "q": "Nina wants a refund for a damaged product.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "refund",
+      "gift",
+      "loan",
+      "discount"
+    ],
+    "why": "글의 중심 내용은 refund입니다.",
+    "family": "en_400"
+  },
+  {
+    "id": "en_401",
+    "level": "2",
+    "cat": "대화",
+    "q": "Dan needs a friend to explain a difficult math problem.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could you explain how to solve this problem?",
+      "Could you finish all my homework for me?",
+      "Can you lend me a novel?",
+      "Shall we stop studying math forever?"
+    ],
+    "why": "상황에 맞는 표현은 “Could you explain how to solve this problem?”입니다.",
+    "family": "en_401"
+  },
+  {
+    "id": "en_402",
+    "level": "2",
+    "cat": "독해",
+    "q": "Dan needs a friend to explain a difficult math problem.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "explanation",
+      "answer sheet",
+      "new textbook",
+      "calculator"
+    ],
+    "why": "글의 중심 내용은 explanation입니다.",
+    "family": "en_402"
+  },
+  {
+    "id": "en_403",
+    "level": "2",
+    "cat": "대화",
+    "q": "Ara wants to congratulate her friend on winning a contest.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Congratulations on winning the contest!",
+      "I'm sorry for your loss.",
+      "Get well soon.",
+      "Have a safe trip."
+    ],
+    "why": "상황에 맞는 표현은 “Congratulations on winning the contest!”입니다.",
+    "family": "en_403"
+  },
+  {
+    "id": "en_404",
+    "level": "2",
+    "cat": "독해",
+    "q": "Ara wants to congratulate her friend on winning a contest.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "winning a contest",
+      "moving house",
+      "getting sick",
+      "missing a bus"
+    ],
+    "why": "글의 중심 내용은 winning a contest입니다.",
+    "family": "en_404"
+  },
+  {
+    "id": "en_405",
+    "level": "2",
+    "cat": "대화",
+    "q": "Jun has an appointment at three and is running late.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I'm sorry, I'll be a little late.",
+      "I'll arrive an hour early.",
+      "I've canceled your appointment.",
+      "I don't need an appointment."
+    ],
+    "why": "상황에 맞는 표현은 “I'm sorry, I'll be a little late.”입니다.",
+    "family": "en_405"
+  },
+  {
+    "id": "en_406",
+    "level": "2",
+    "cat": "독해",
+    "q": "Jun has an appointment at three and is running late.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "three",
+      "one",
+      "two",
+      "five"
+    ],
+    "why": "글의 중심 내용은 three입니다.",
+    "family": "en_406"
+  },
+  {
+    "id": "en_407",
+    "level": "2",
+    "cat": "대화",
+    "q": "Lucy wants her team to share work equally.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Let's divide the tasks fairly.",
+      "One person should do everything.",
+      "Let's cancel the project.",
+      "Nobody needs to work."
+    ],
+    "why": "상황에 맞는 표현은 “Let's divide the tasks fairly.”입니다.",
+    "family": "en_407"
+  },
+  {
+    "id": "en_408",
+    "level": "2",
+    "cat": "독해",
+    "q": "Lucy wants her team to share work equally.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "equal work",
+      "more money",
+      "less time",
+      "new equipment"
+    ],
+    "why": "글의 중심 내용은 equal work입니다.",
+    "family": "en_408"
+  },
+  {
+    "id": "en_409",
+    "level": "2",
+    "cat": "대화",
+    "q": "Mike wants to check if a piece of news is true.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Let's check a reliable source first.",
+      "Let's share it without checking.",
+      "Let's change the headline.",
+      "Let's ignore every news source."
+    ],
+    "why": "상황에 맞는 표현은 “Let's check a reliable source first.”입니다.",
+    "family": "en_409"
+  },
+  {
+    "id": "en_410",
+    "level": "2",
+    "cat": "독해",
+    "q": "Mike wants to check if a piece of news is true.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "verification",
+      "advertising",
+      "translation",
+      "entertainment"
+    ],
+    "why": "글의 중심 내용은 verification입니다.",
+    "family": "en_410"
+  },
+  {
+    "id": "en_411",
+    "level": "3",
+    "cat": "대화",
+    "q": "Mina read a report based on only five participants and doubts its conclusion.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "We need a larger sample before drawing a conclusion.",
+      "Five people always represent everyone.",
+      "The conclusion must be true because it is printed.",
+      "We should ignore all research."
+    ],
+    "why": "상황에 맞는 표현은 “We need a larger sample before drawing a conclusion.”입니다.",
+    "family": "en_411"
+  },
+  {
+    "id": "en_412",
+    "level": "3",
+    "cat": "독해",
+    "q": "Mina read a report based on only five participants and doubts its conclusion.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "sample size",
+      "report length",
+      "publication color",
+      "author age"
+    ],
+    "why": "글의 중심 내용은 sample size입니다.",
+    "family": "en_412"
+  },
+  {
+    "id": "en_413",
+    "level": "3",
+    "cat": "대화",
+    "q": "Tom's friend claims that a product works because a celebrity uses it.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "We should look for evidence beyond the endorsement.",
+      "A celebrity's opinion proves effectiveness.",
+      "Expensive products always work.",
+      "No product can be tested."
+    ],
+    "why": "상황에 맞는 표현은 “We should look for evidence beyond the endorsement.”입니다.",
+    "family": "en_413"
+  },
+  {
+    "id": "en_414",
+    "level": "3",
+    "cat": "독해",
+    "q": "Tom's friend claims that a product works because a celebrity uses it.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "evidence",
+      "price",
+      "packaging",
+      "popularity"
+    ],
+    "why": "글의 중심 내용은 evidence입니다.",
+    "family": "en_414"
+  },
+  {
+    "id": "en_415",
+    "level": "3",
+    "cat": "대화",
+    "q": "Jina needs to disagree with a proposal without offending her teammate.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I understand your reasoning, but may I suggest an alternative?",
+      "Your idea is worthless.",
+      "I agree, even though I disagree.",
+      "Let's never discuss this again."
+    ],
+    "why": "상황에 맞는 표현은 “I understand your reasoning, but may I suggest an alternative?”입니다.",
+    "family": "en_415"
+  },
+  {
+    "id": "en_416",
+    "level": "3",
+    "cat": "독해",
+    "q": "Jina needs to disagree with a proposal without offending her teammate.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "polite disagreement",
+      "unconditional agreement",
+      "apology",
+      "gratitude"
+    ],
+    "why": "글의 중심 내용은 polite disagreement입니다.",
+    "family": "en_416"
+  },
+  {
+    "id": "en_417",
+    "level": "3",
+    "cat": "대화",
+    "q": "Ben notices that two articles describe the same event differently.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Let's compare their sources and perspectives.",
+      "Only the shorter article is true.",
+      "Both must be false.",
+      "We should choose the one with more pictures."
+    ],
+    "why": "상황에 맞는 표현은 “Let's compare their sources and perspectives.”입니다.",
+    "family": "en_417"
+  },
+  {
+    "id": "en_418",
+    "level": "3",
+    "cat": "독해",
+    "q": "Ben notices that two articles describe the same event differently.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "perspectives",
+      "font size",
+      "paper quality",
+      "word count"
+    ],
+    "why": "글의 중심 내용은 perspectives입니다.",
+    "family": "en_418"
+  },
+  {
+    "id": "en_419",
+    "level": "3",
+    "cat": "대화",
+    "q": "Sora has a deadline but an unexpected emergency makes it impossible to finish.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could I request an extension due to an emergency?",
+      "I completed it before the deadline.",
+      "Please give me a higher score.",
+      "I will ignore the assignment."
+    ],
+    "why": "상황에 맞는 표현은 “Could I request an extension due to an emergency?”입니다.",
+    "family": "en_419"
+  },
+  {
+    "id": "en_420",
+    "level": "3",
+    "cat": "독해",
+    "q": "Sora has a deadline but an unexpected emergency makes it impossible to finish.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "extension",
+      "reward",
+      "promotion",
+      "refund"
+    ],
+    "why": "글의 중심 내용은 extension입니다.",
+    "family": "en_420"
+  },
+  {
+    "id": "en_421",
+    "level": "3",
+    "cat": "대화",
+    "q": "Amy wants to make a claim about pollution but has no data.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "We should gather evidence before making the claim.",
+      "Let's invent some statistics.",
+      "Our feelings are sufficient proof.",
+      "We should avoid every environmental topic."
+    ],
+    "why": "상황에 맞는 표현은 “We should gather evidence before making the claim.”입니다.",
+    "family": "en_421"
+  },
+  {
+    "id": "en_422",
+    "level": "3",
+    "cat": "독해",
+    "q": "Amy wants to make a claim about pollution but has no data.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "evidence",
+      "decoration",
+      "advertising",
+      "celebration"
+    ],
+    "why": "글의 중심 내용은 evidence입니다.",
+    "family": "en_422"
+  },
+  {
+    "id": "en_423",
+    "level": "3",
+    "cat": "대화",
+    "q": "David wants to encourage a shy teammate to speak without pressure.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Would you like to share your thoughts when you're ready?",
+      "You must speak immediately.",
+      "Nobody wants to hear you.",
+      "I'll answer every question for you."
+    ],
+    "why": "상황에 맞는 표현은 “Would you like to share your thoughts when you're ready?”입니다.",
+    "family": "en_423"
+  },
+  {
+    "id": "en_424",
+    "level": "3",
+    "cat": "독해",
+    "q": "David wants to encourage a shy teammate to speak without pressure.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "encouragement",
+      "punishment",
+      "competition",
+      "complaint"
+    ],
+    "why": "글의 중심 내용은 encouragement입니다.",
+    "family": "en_424"
+  },
+  {
+    "id": "en_425",
+    "level": "3",
+    "cat": "대화",
+    "q": "Yuna thinks a graph is misleading because its vertical axis starts at 95.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "We should examine the scale before interpreting the difference.",
+      "The graph proves a huge difference automatically.",
+      "The graph has no numbers.",
+      "All graphs are equally misleading."
+    ],
+    "why": "상황에 맞는 표현은 “We should examine the scale before interpreting the difference.”입니다.",
+    "family": "en_425"
+  },
+  {
+    "id": "en_426",
+    "level": "3",
+    "cat": "독해",
+    "q": "Yuna thinks a graph is misleading because its vertical axis starts at 95.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "axis scale",
+      "title font",
+      "author name",
+      "paper size"
+    ],
+    "why": "글의 중심 내용은 axis scale입니다.",
+    "family": "en_426"
+  },
+  {
+    "id": "en_427",
+    "level": "3",
+    "cat": "대화",
+    "q": "Leo wants to acknowledge a mistake in a team report.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "I take responsibility for the error and will correct it.",
+      "Someone else must be blamed.",
+      "Let's hide the report.",
+      "There can never be mistakes."
+    ],
+    "why": "상황에 맞는 표현은 “I take responsibility for the error and will correct it.”입니다.",
+    "family": "en_427"
+  },
+  {
+    "id": "en_428",
+    "level": "3",
+    "cat": "독해",
+    "q": "Leo wants to acknowledge a mistake in a team report.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "responsibility",
+      "denial",
+      "avoidance",
+      "accusation"
+    ],
+    "why": "글의 중심 내용은 responsibility입니다.",
+    "family": "en_428"
+  },
+  {
+    "id": "en_429",
+    "level": "3",
+    "cat": "대화",
+    "q": "Hana wants to clarify an ambiguous instruction before acting.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could you clarify what you mean by that instruction?",
+      "I'll guess and act immediately.",
+      "I will ignore the instruction.",
+      "I already know every detail."
+    ],
+    "why": "상황에 맞는 표현은 “Could you clarify what you mean by that instruction?”입니다.",
+    "family": "en_429"
+  },
+  {
+    "id": "en_430",
+    "level": "3",
+    "cat": "독해",
+    "q": "Hana wants to clarify an ambiguous instruction before acting.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "clarification",
+      "approval",
+      "invitation",
+      "compliment"
+    ],
+    "why": "글의 중심 내용은 clarification입니다.",
+    "family": "en_430"
+  },
+  {
+    "id": "en_431",
+    "level": "3",
+    "cat": "대화",
+    "q": "Eric wants to distinguish a fact from an opinion in a review.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Which statement can be checked against evidence?",
+      "Which statement sounds most exciting?",
+      "Which statement is longest?",
+      "Which statement uses the largest font?"
+    ],
+    "why": "상황에 맞는 표현은 “Which statement can be checked against evidence?”입니다.",
+    "family": "en_431"
+  },
+  {
+    "id": "en_432",
+    "level": "3",
+    "cat": "독해",
+    "q": "Eric wants to distinguish a fact from an opinion in a review.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "verifiability",
+      "excitement",
+      "length",
+      "appearance"
+    ],
+    "why": "글의 중심 내용은 verifiability입니다.",
+    "family": "en_432"
+  },
+  {
+    "id": "en_433",
+    "level": "3",
+    "cat": "대화",
+    "q": "Mina suspects a conclusion confuses correlation with causation.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Could another factor explain the relationship?",
+      "Correlation always proves causation.",
+      "There is no relationship in any data.",
+      "Every cause must have only one effect."
+    ],
+    "why": "상황에 맞는 표현은 “Could another factor explain the relationship?”입니다.",
+    "family": "en_433"
+  },
+  {
+    "id": "en_434",
+    "level": "3",
+    "cat": "독해",
+    "q": "Mina suspects a conclusion confuses correlation with causation.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "alternative explanation",
+      "translation",
+      "formatting",
+      "advertising"
+    ],
+    "why": "글의 중심 내용은 alternative explanation입니다.",
+    "family": "en_434"
+  },
+  {
+    "id": "en_435",
+    "level": "3",
+    "cat": "대화",
+    "q": "Paul wants to negotiate a fair solution when two groups need the same room.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Can we agree on a schedule that works for both groups?",
+      "My group should always have the room.",
+      "Let's lock the room forever.",
+      "Neither group should meet anywhere."
+    ],
+    "why": "상황에 맞는 표현은 “Can we agree on a schedule that works for both groups?”입니다.",
+    "family": "en_435"
+  },
+  {
+    "id": "en_436",
+    "level": "3",
+    "cat": "독해",
+    "q": "Paul wants to negotiate a fair solution when two groups need the same room.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "compromise",
+      "punishment",
+      "competition",
+      "avoidance"
+    ],
+    "why": "글의 중심 내용은 compromise입니다.",
+    "family": "en_436"
+  },
+  {
+    "id": "en_437",
+    "level": "3",
+    "cat": "대화",
+    "q": "Jisu wants to summarize a long article without distorting its message.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Let's identify the main claim and supporting points.",
+      "Let's copy only the title.",
+      "Let's add our own unrelated opinions.",
+      "Let's remove the main claim."
+    ],
+    "why": "상황에 맞는 표현은 “Let's identify the main claim and supporting points.”입니다.",
+    "family": "en_437"
+  },
+  {
+    "id": "en_438",
+    "level": "3",
+    "cat": "독해",
+    "q": "Jisu wants to summarize a long article without distorting its message.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "main claim",
+      "author age",
+      "font",
+      "publication price"
+    ],
+    "why": "글의 중심 내용은 main claim입니다.",
+    "family": "en_438"
+  },
+  {
+    "id": "en_439",
+    "level": "3",
+    "cat": "대화",
+    "q": "Nina needs to express uncertainty about a prediction.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "It is possible, but the evidence is not conclusive.",
+      "It will definitely happen without exception.",
+      "It can never happen under any condition.",
+      "I have proved it mathematically."
+    ],
+    "why": "상황에 맞는 표현은 “It is possible, but the evidence is not conclusive.”입니다.",
+    "family": "en_439"
+  },
+  {
+    "id": "en_440",
+    "level": "3",
+    "cat": "독해",
+    "q": "Nina needs to express uncertainty about a prediction.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "uncertainty",
+      "certainty",
+      "command",
+      "apology"
+    ],
+    "why": "글의 중심 내용은 uncertainty입니다.",
+    "family": "en_440"
+  },
+  {
+    "id": "en_441",
+    "level": "3",
+    "cat": "대화",
+    "q": "Dan wants to check whether a website is trustworthy.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Let's check the author, date, and supporting sources.",
+      "Let's trust it because it has colorful pictures.",
+      "Let's trust every anonymous post.",
+      "Let's judge it only by its name."
+    ],
+    "why": "상황에 맞는 표현은 “Let's check the author, date, and supporting sources.”입니다.",
+    "family": "en_441"
+  },
+  {
+    "id": "en_442",
+    "level": "3",
+    "cat": "독해",
+    "q": "Dan wants to check whether a website is trustworthy.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "source credibility",
+      "design color",
+      "page length",
+      "typing speed"
+    ],
+    "why": "글의 중심 내용은 source credibility입니다.",
+    "family": "en_442"
+  },
+  {
+    "id": "en_443",
+    "level": "3",
+    "cat": "대화",
+    "q": "Ara wants to respond to criticism constructively.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Thank you; I'll consider how to improve the work.",
+      "I refuse to listen to any criticism.",
+      "I'll insult the reviewer.",
+      "I'll delete the entire project."
+    ],
+    "why": "상황에 맞는 표현은 “Thank you; I'll consider how to improve the work.”입니다.",
+    "family": "en_443"
+  },
+  {
+    "id": "en_444",
+    "level": "3",
+    "cat": "독해",
+    "q": "Ara wants to respond to criticism constructively.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "improvement",
+      "retaliation",
+      "avoidance",
+      "celebration"
+    ],
+    "why": "글의 중심 내용은 improvement입니다.",
+    "family": "en_444"
+  },
+  {
+    "id": "en_445",
+    "level": "3",
+    "cat": "대화",
+    "q": "Jun wants to explain why a plan failed despite careful preparation.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Unexpected conditions affected the outcome.",
+      "Preparation guarantees success every time.",
+      "The plan never existed.",
+      "Every failure is intentional."
+    ],
+    "why": "상황에 맞는 표현은 “Unexpected conditions affected the outcome.”입니다.",
+    "family": "en_445"
+  },
+  {
+    "id": "en_446",
+    "level": "3",
+    "cat": "독해",
+    "q": "Jun wants to explain why a plan failed despite careful preparation.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "unexpected conditions",
+      "lack of any plan",
+      "intentional failure",
+      "guaranteed success"
+    ],
+    "why": "글의 중심 내용은 unexpected conditions입니다.",
+    "family": "en_446"
+  },
+  {
+    "id": "en_447",
+    "level": "3",
+    "cat": "대화",
+    "q": "Lucy wants to propose a way to reduce waste without banning all packaging.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "We could encourage reusable containers and reduce unnecessary packaging.",
+      "Let's ban every container immediately.",
+      "Let's increase unnecessary packaging.",
+      "Let's ignore waste entirely."
+    ],
+    "why": "상황에 맞는 표현은 “We could encourage reusable containers and reduce unnecessary packaging.”입니다.",
+    "family": "en_447"
+  },
+  {
+    "id": "en_448",
+    "level": "3",
+    "cat": "독해",
+    "q": "Lucy wants to propose a way to reduce waste without banning all packaging.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "reusable containers",
+      "more packaging",
+      "no changes",
+      "more waste"
+    ],
+    "why": "글의 중심 내용은 reusable containers입니다.",
+    "family": "en_448"
+  },
+  {
+    "id": "en_449",
+    "level": "3",
+    "cat": "대화",
+    "q": "Mike wants to decide between two solutions with different costs and benefits.\n이 상황에서 가장 적절한 말은?",
+    "options": [
+      "Let's compare their advantages and drawbacks.",
+      "Let's always choose the most expensive one.",
+      "Let's ignore their benefits.",
+      "Let's choose randomly without discussion."
+    ],
+    "why": "상황에 맞는 표현은 “Let's compare their advantages and drawbacks.”입니다.",
+    "family": "en_449"
+  },
+  {
+    "id": "en_450",
+    "level": "3",
+    "cat": "독해",
+    "q": "Mike wants to decide between two solutions with different costs and benefits.\n글에서 중심이 되는 내용이나 목적은?",
+    "options": [
+      "trade-offs",
+      "appearance",
+      "luck",
+      "popularity"
+    ],
+    "why": "글의 중심 내용은 trade-offs입니다.",
+    "family": "en_450"
+  }
+]
